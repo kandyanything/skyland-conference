@@ -1,0 +1,106 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AthlitIQ//Skyland Conference//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Skyland Conference — Bernards High School Girls Ice Hockey
+X-WR-TIMEZONE:America/New_York
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ds:2535:7824779@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261203T161000
+DTEND;TZID=America/New_York:20261203T181000
+SUMMARY:Bernards High School at Oak Knoll High School (Varsity Girls Girl
+ s Ice Hockey)
+DESCRIPTION:Varsity Girls Girls Ice Hockey - Away - 4:10 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2535:7824785@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261209T174000
+DTEND;TZID=America/New_York:20261209T194000
+SUMMARY:Bernards High School vs Randolph High School (Varsity Girls Girls
+  Ice Hockey)
+DESCRIPTION:Varsity Girls Girls Ice Hockey - Home - 5:40 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2535:7824790@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261218T154500
+DTEND;TZID=America/New_York:20261218T174500
+SUMMARY:Bernards High School at The Hun School (Varsity Girls Girls Ice H
+ ockey)
+DESCRIPTION:Varsity Girls Girls Ice Hockey - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2535:7824798@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270108T160000
+DTEND;TZID=America/New_York:20270108T180000
+SUMMARY:Bernards High School at Kent Place School (Varsity Girls Girls Ic
+ e Hockey)
+DESCRIPTION:Varsity Girls Girls Ice Hockey - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2535:7824802@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270114T160000
+DTEND;TZID=America/New_York:20270114T180000
+SUMMARY:Bernards High School at The Pingry School (Varsity Girls Girls Ic
+ e Hockey)
+DESCRIPTION:Varsity Girls Girls Ice Hockey - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2535:7824804@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270120T163000
+DTEND;TZID=America/New_York:20270120T183000
+SUMMARY:Bernards High School at East Side High School (Varsity Girls Girl
+ s Ice Hockey)
+DESCRIPTION:Varsity Girls Girls Ice Hockey - Away - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2535:7824811@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270129T174500
+DTEND;TZID=America/New_York:20270129T194500
+SUMMARY:Bernards High School vs Trinity Hall (Varsity Girls Girls Ice Hoc
+ key)
+DESCRIPTION:Varsity Girls Girls Ice Hockey - Home - 5:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2535:7824823@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270131T174500
+DTEND;TZID=America/New_York:20270131T194500
+SUMMARY:Bernards High School vs Glen Rock High School (Varsity Girls Girl
+ s Ice Hockey)
+DESCRIPTION:Varsity Girls Girls Ice Hockey - Home - 5:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2535:7824829@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270207T202000
+DTEND;TZID=America/New_York:20270207T222000
+SUMMARY:Bernards High School vs Cranford High School (Varsity Girls Girls
+  Ice Hockey)
+DESCRIPTION:Varsity Girls Girls Ice Hockey - Home - 8:20 PM
+END:VEVENT
+END:VCALENDAR
