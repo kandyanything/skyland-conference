@@ -286,11 +286,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:2549:7542801@skyland-conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270511
-DTEND;VALUE=DATE:20270512
+DTSTART;TZID=America/New_York:20270511T160000
+DTEND;TZID=America/New_York:20270511T180000
 SUMMARY:Bridgewater-Raritan High School at Ridge High School (Varsity Boy
  s Baseball)
-DESCRIPTION:Varsity Boys Baseball - Away
+DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2549:7786648@skyland-conference
@@ -300,15 +300,6 @@ DTEND;VALUE=DATE:20270512
 SUMMARY:Bridgewater-Raritan High School at Ridge High School (Varsity Boy
  s Baseball)
 DESCRIPTION:Varsity Boys Baseball - Away
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2830:7542801@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270511
-DTEND;VALUE=DATE:20270512
-SUMMARY:Ridge High School vs Bridgewater-Raritan High School (Varsity Boy
- s Baseball)
-DESCRIPTION:Varsity Boys Baseball - Home
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2830:7786648@skyland-conference
