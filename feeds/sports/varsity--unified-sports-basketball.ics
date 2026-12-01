@@ -23,30 +23,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ds:2549:7725327@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261221T160000
-DTEND;TZID=America/New_York:20261221T180000
-SUMMARY:Bridgewater-Raritan High School vs Randolph High School (Varsity 
- Coed Unified Sports Basketball)
-DESCRIPTION:Varsity Coed Unified Sports Basketball - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2653:7726639@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T160000
 DTEND;TZID=America/New_York:20270105T180000
 SUMMARY:Hillsborough High School at Old Bridge High School (Varsity Coed 
  Unified Sports Basketball)
-DESCRIPTION:Varsity Coed Unified Sports Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2549:7725333@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270106T160000
-DTEND;TZID=America/New_York:20270106T180000
-SUMMARY:Bridgewater-Raritan High School at Bloomfield High School (Varsit
- y Coed Unified Sports Basketball)
 DESCRIPTION:Varsity Coed Unified Sports Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -59,7 +41,7 @@ SUMMARY:Hillsborough High School at Hunterdon Central Regional H.S. (Vars
 DESCRIPTION:Varsity Coed Unified Sports Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2665:7783873@skyland-conference
+UID:ds:2665:7729857@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T160000
 DTEND;TZID=America/New_York:20270107T180000
@@ -86,22 +68,13 @@ SUMMARY:Montgomery High School at Hillsborough Athletics (Varsity Coed Un
 DESCRIPTION:Varsity Coed Unified Sports Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2549:7769407@skyland-conference
+UID:ds:2830:7758552@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T160000
 DTEND;TZID=America/New_York:20270111T180000
-SUMMARY:Bridgewater-Raritan High School at North Hunterdon High School (V
- arsity Coed Unified Sports Basketball)
-DESCRIPTION:Varsity Coed Unified Sports Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2549:7758552@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270111T160000
-DTEND;TZID=America/New_York:20270111T180000
-SUMMARY:Bridgewater-Raritan High School vs Ridge High School (Varsity Coe
+SUMMARY:Ridge High School at Bridgewater-Raritan High School (Varsity Coe
  d Unified Sports Basketball)
-DESCRIPTION:Varsity Coed Unified Sports Basketball - Home - 4:00 PM
+DESCRIPTION:Varsity Coed Unified Sports Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2665:7730879@skyland-conference
@@ -111,15 +84,6 @@ DTEND;TZID=America/New_York:20270112T174500
 SUMMARY:Hunterdon Central Regional H.S. vs TBA NJ (Varsity Coed Unified S
  ports Basketball)
 DESCRIPTION:Varsity Coed Unified Sports Basketball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2549:7727945@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270113T160000
-DTEND;TZID=America/New_York:20270113T180000
-SUMMARY:Bridgewater-Raritan High School vs Bloomfield High School (Varsit
- y Coed Unified Sports Basketball)
-DESCRIPTION:Varsity Coed Unified Sports Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2830:7758561@skyland-conference
@@ -136,24 +100,6 @@ DTSTART;TZID=America/New_York:20270119T160000
 DTEND;TZID=America/New_York:20270119T180000
 SUMMARY:Hunterdon Central Regional H.S. vs TBA NJ (Varsity Coed Unified S
  ports Basketball)
-DESCRIPTION:Varsity Coed Unified Sports Basketball - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2549:7728112@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270120T160000
-DTEND;TZID=America/New_York:20270120T180000
-SUMMARY:Bridgewater-Raritan High School at Montgomery High School (Varsit
- y Coed Unified Sports Basketball)
-DESCRIPTION:Varsity Coed Unified Sports Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2549:7727951@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270120T160000
-DTEND;TZID=America/New_York:20270120T180000
-SUMMARY:Bridgewater-Raritan High School vs Union City High School (Varsit
- y Coed Unified Sports Basketball)
 DESCRIPTION:Varsity Coed Unified Sports Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -175,21 +121,21 @@ SUMMARY:Hunterdon Central Regional H.S. at Hillsborough Athletics (Varsit
 DESCRIPTION:Varsity Coed Unified Sports Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2741:7728112@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270120T160000
+DTEND;TZID=America/New_York:20270120T180000
+SUMMARY:Montgomery High School vs Bridgewater-Raritan High School (Varsit
+ y Coed Unified Sports Basketball)
+DESCRIPTION:Varsity Coed Unified Sports Basketball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2830:7758684@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T160000
 DTEND;TZID=America/New_York:20270120T180000
 SUMMARY:Ridge High School vs Morris Knolls High School (Varsity Coed Unif
  ied Sports Basketball)
-DESCRIPTION:Varsity Coed Unified Sports Basketball - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2549:7728117@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270125T160000
-DTEND;TZID=America/New_York:20270125T180000
-SUMMARY:Bridgewater-Raritan High School vs Monroe Township School Distric
- t (Varsity Coed Unified Sports Basketball)
 DESCRIPTION:Varsity Coed Unified Sports Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -200,15 +146,6 @@ DTEND;TZID=America/New_York:20270126T184000
 SUMMARY:Hillsborough High School at Summit High School (Varsity Coed Unif
  ied Sports Basketball)
 DESCRIPTION:Varsity Coed Unified Sports Basketball - Away - 4:40 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2549:7784922@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270127T160000
-DTEND;TZID=America/New_York:20270127T180000
-SUMMARY:Bridgewater-Raritan High School vs Hunterdon Central Regional H.S
- . (Varsity Coed Unified Sports Basketball)
-DESCRIPTION:Varsity Coed Unified Sports Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2665:7784922@skyland-conference
@@ -247,24 +184,6 @@ SUMMARY:Ridge High School at North Hunterdon High School (Varsity Coed Un
 DESCRIPTION:Varsity Coed Unified Sports Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2549:7728126@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270202T160000
-DTEND;TZID=America/New_York:20270202T180000
-SUMMARY:Bridgewater-Raritan High School at West Morris Central High Schoo
- l (Varsity Coed Unified Sports Basketball)
-DESCRIPTION:Varsity Coed Unified Sports Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2549:7728130@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270203T160000
-DTEND;TZID=America/New_York:20270203T180000
-SUMMARY:Bridgewater-Raritan High School vs West Morris Mendham High Schoo
- l (Varsity Coed Unified Sports Basketball)
-DESCRIPTION:Varsity Coed Unified Sports Basketball - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2830:7758693@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270203T160000
@@ -289,15 +208,6 @@ DTSTART;TZID=America/New_York:20270208T160000
 DTEND;TZID=America/New_York:20270208T180000
 SUMMARY:Hillsborough High School vs Old Bridge High School (Varsity Coed 
  Unified Sports Basketball)
-DESCRIPTION:Varsity Coed Unified Sports Basketball - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2549:7728141@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270209T160000
-DTEND;TZID=America/New_York:20270209T180000
-SUMMARY:Bridgewater-Raritan High School vs TBA NJ (Varsity Coed Unified S
- ports Basketball)
 DESCRIPTION:Varsity Coed Unified Sports Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -346,15 +256,6 @@ SUMMARY:Ridge High School vs West Morris Mendham High School (Varsity Coe
 DESCRIPTION:Varsity Coed Unified Sports Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2549:7728150@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270211T160000
-DTEND;TZID=America/New_York:20270211T180000
-SUMMARY:Bridgewater-Raritan High School at TBA NJ (Varsity Coed Unified S
- ports Basketball)
-DESCRIPTION:Varsity Coed Unified Sports Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2830:7758725@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270216T160000
@@ -373,31 +274,13 @@ SUMMARY:Hillsborough High School at North Hunterdon High School (Varsity
 DESCRIPTION:Varsity Coed Unified Sports Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2549:7728156@skyland-conference
+UID:ds:2741:7728156@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270218T160000
 DTEND;TZID=America/New_York:20270218T180000
-SUMMARY:Bridgewater-Raritan High School vs Montgomery High School (Varsit
+SUMMARY:Montgomery High School at Bridgewater-Raritan High School (Varsit
  y Coed Unified Sports Basketball)
-DESCRIPTION:Varsity Coed Unified Sports Basketball - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2549:7769399@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270218T160000
-DTEND;TZID=America/New_York:20270218T180000
-SUMMARY:Bridgewater-Raritan High School at Monroe Township School Distric
- t (Varsity Coed Unified Sports Basketball)
 DESCRIPTION:Varsity Coed Unified Sports Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2549:7724963@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270219T110000
-DTEND;TZID=America/New_York:20270219T130000
-SUMMARY:Bridgewater-Raritan High School at Monroe Township School Distric
- t (Varsity Coed Unified Sports Basketball)
-DESCRIPTION:Varsity Coed Unified Sports Basketball - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2830:7758729@skyland-conference
