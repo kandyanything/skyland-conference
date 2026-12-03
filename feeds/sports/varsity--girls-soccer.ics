@@ -1411,15 +1411,6 @@ SUMMARY:Watchung Hills Regional H.S. at Kearny High School (Varsity Girls
 DESCRIPTION:Varsity Girls Girls Soccer - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2545:7336280@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20260915
-DTEND;VALUE=DATE:20260916
-SUMMARY:Bound Brook High School at Manville High School (Varsity Girls Gi
- rls Soccer)
-DESCRIPTION:Varsity Girls Girls Soccer - Away
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2545:7335149@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20260915
@@ -1427,6 +1418,15 @@ DTEND;VALUE=DATE:20260916
 SUMMARY:Bound Brook High School vs Mount Saint Mary Academy (Varsity Girl
  s Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Home
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2545:7336280@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:Bound Brook High School at Manville High School (Varsity Girls Gi
+ rls Soccer)
+DESCRIPTION:Varsity Girls Girls Soccer - Away
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2549:7335090@skyland-conference
@@ -2384,15 +2384,6 @@ SUMMARY:Bound Brook High School at Manville High School (Varsity Girls Gi
 DESCRIPTION:Varsity Girls Girls Soccer - Away
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2545:7335156@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20260924
-DTEND;VALUE=DATE:20260925
-SUMMARY:Bound Brook High School at Gill St. Bernard's School (Varsity Gir
- ls Girls Soccer)
-DESCRIPTION:Varsity Girls Girls Soccer - Away
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2545:7336292@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20260924
@@ -2402,12 +2393,12 @@ SUMMARY:Bound Brook High School at College Achieve Central Charter School
 DESCRIPTION:Varsity Girls Girls Soccer - Away
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2549:7335099@skyland-conference
+UID:ds:2545:7335156@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20260925
-SUMMARY:Bridgewater-Raritan High School at Voorhees High School (Varsity 
- Girls Girls Soccer)
+SUMMARY:Bound Brook High School at Gill St. Bernard's School (Varsity Gir
+ ls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Away
 END:VEVENT
 BEGIN:VEVENT
@@ -2420,13 +2411,13 @@ SUMMARY:Bridgewater-Raritan High School vs Franklin High School (Varsity
 DESCRIPTION:Varsity Girls Girls Soccer - Home
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2586:7334732@skyland-conference
+UID:ds:2549:7335099@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20260925
-SUMMARY:Delaware Valley Regional H.S. vs Gill St. Bernard's School (Varsi
- ty Girls Girls Soccer)
-DESCRIPTION:Varsity Girls Girls Soccer - Home
+SUMMARY:Bridgewater-Raritan High School at Voorhees High School (Varsity 
+ Girls Girls Soccer)
+DESCRIPTION:Varsity Girls Girls Soccer - Away
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2586:7336294@skyland-conference
@@ -2438,13 +2429,13 @@ SUMMARY:Delaware Valley Regional H.S. vs Mount Saint Mary Academy (Varsit
 DESCRIPTION:Varsity Girls Girls Soccer - Home
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2617:7334682@skyland-conference
+UID:ds:2586:7334732@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20260925
-SUMMARY:Franklin High School at Bridgewater-Raritan High School (Varsity 
- Girls Girls Soccer)
-DESCRIPTION:Varsity Girls Girls Soccer - Away
+SUMMARY:Delaware Valley Regional H.S. vs Gill St. Bernard's School (Varsi
+ ty Girls Girls Soccer)
+DESCRIPTION:Varsity Girls Girls Soccer - Home
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2617:7335101@skyland-conference
@@ -2454,6 +2445,15 @@ DTEND;VALUE=DATE:20260925
 SUMMARY:Franklin High School vs North Hunterdon High School (Varsity Girl
  s Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Home
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2617:7334682@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:Franklin High School at Bridgewater-Raritan High School (Varsity 
+ Girls Girls Soccer)
+DESCRIPTION:Varsity Girls Girls Soccer - Away
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2653:7335100@skyland-conference
@@ -3213,7 +3213,7 @@ SUMMARY:Immaculata High School at Robbinsville High School/Pond Road Midd
 DESCRIPTION:Varsity Girls Girls Soccer - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:3106fcb1-5ff4-44dc-a037-cd09163d6794@skyland
+UID:bb:MountSaintMaryAcademy:d401ad43-bdc3-4353-acc4-4f1510950b03@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261003T060000
@@ -3420,7 +3420,7 @@ SUMMARY:South Hunterdon Regional H.S. vs Bound Brook High School (Varsity
 DESCRIPTION:Varsity Girls Girls Soccer - Home
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:8495279c-0c91-4554-a830-c651f3f578fb@skyland
+UID:bb:MountSaintMaryAcademy:3df6ac06-6fb3-4b2f-8540-5780bc807777@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261006T113000
@@ -3637,7 +3637,7 @@ SUMMARY:Bridgewater-Raritan High School vs Phillipsburg High School (Vars
 DESCRIPTION:Varsity Girls Girls Soccer - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:309b089e-027f-4294-907d-6c77ab63d299@skyland
+UID:bb:MountSaintMaryAcademy:3f9ffb49-0dfc-48a2-be1f-8678142d7003@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261008T120000
@@ -3998,7 +3998,7 @@ SUMMARY:Watchung Hills Regional H.S. at Immaculata High School (Varsity G
 DESCRIPTION:Varsity Girls Girls Soccer - Away - 2:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:3287fa8f-c5d4-4b82-8af2-ea3d8450034c@skyland
+UID:bb:MountSaintMaryAcademy:9f6a9b84-b2ce-40eb-b73d-0cdb7e2fd157@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261012T120000
@@ -4035,7 +4035,7 @@ SUMMARY:Delaware Valley Regional H.S. vs Manville High School (Varsity Gi
 DESCRIPTION:Varsity Girls Girls Soccer - Home
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:ba277707-97af-45ee-884d-86f2d8c32daa@skyland
+UID:bb:MountSaintMaryAcademy:10f02f6e-1be7-4a22-8703-852a0d98741a@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261013T120000
@@ -4251,7 +4251,7 @@ SUMMARY:Watchung Hills Regional H.S. vs Montclair High School (Varsity Gi
 DESCRIPTION:Varsity Girls Girls Soccer - Home - 6:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:274641b3-9d59-429e-a3ec-e2ea50ad3e39@skyland
+UID:bb:MountSaintMaryAcademy:3033af57-d726-407c-9619-1e3ba935aab3@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261015T120000
@@ -4660,7 +4660,7 @@ SUMMARY:South Hunterdon Regional H.S. at Mount Saint Mary Academy (Varsit
 DESCRIPTION:Varsity Girls Girls Soccer - Away
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:76761a36-710e-4e48-aa55-9f27f786f562@skyland
+UID:bb:MountSaintMaryAcademy:3e7f4adf-72be-46f8-916a-f033c1ad40ba@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261020T120000
@@ -4787,7 +4787,7 @@ SUMMARY:Hillsborough High School at Bridgewater-Raritan High School (Vars
 DESCRIPTION:Varsity Girls Girls Soccer - Away - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:8f225883-426d-4c30-9c85-60afe5fffdfe@skyland
+UID:bb:MountSaintMaryAcademy:56d84a7d-bcba-4eb4-a780-1e5bbf86f38a@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261022T120000
@@ -5023,7 +5023,7 @@ SUMMARY:Warren Hills Regional H.S. at Hackettstown High School (Varsity G
 DESCRIPTION:Varsity Girls Girls Soccer - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:5c7d1911-f8b8-4ecf-ad39-15ac9a1ead44@skyland
+UID:bb:MountSaintMaryAcademy:1b2ae874-23af-46ac-aad3-1c9eaf2193b5@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261026T120000
@@ -5187,7 +5187,7 @@ SUMMARY:Montgomery High School vs The Lawrenceville School (Varsity Girls
 DESCRIPTION:Varsity Girls Girls Soccer - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:c5e0073f-74ca-4cba-884c-0ae8cb7cafef@skyland
+UID:bb:MountSaintMaryAcademy:87f444e4-3392-4fa4-b586-dc943d415f9d@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261029T113000
@@ -5332,7 +5332,7 @@ SUMMARY:Watchung Hills Regional H.S. vs Hillsborough High School (Varsity
 DESCRIPTION:Varsity Girls Girls Soccer - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:adcb2b50-3e54-46bc-a651-fcf4faca5da9@skyland
+UID:bb:MountSaintMaryAcademy:a5787ea6-3e51-44ec-9327-c40350d7ef7b@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261102T090000
@@ -5494,7 +5494,7 @@ SUMMARY:Voorhees High School vs TBD (Varsity Girls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Home
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:1b41eb21-b37d-4b7c-b766-dee4db2f0916@skyland
+UID:bb:MountSaintMaryAcademy:f80a5f7f-3b99-4426-8ea5-b7c9a6c0f98f@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261105T090000
