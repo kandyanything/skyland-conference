@@ -1276,15 +1276,6 @@ SUMMARY:Delaware Valley Regional H.S. at Bernards High School (Freshman B
 DESCRIPTION:Freshman Boys Boys Soccer - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7478014@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260915T170000
-DTEND;TZID=America/New_York:20260915T190000
-SUMMARY:Bernards High School vs Delaware Valley Regional H.S. (Varsity Bo
- ys Boys Soccer)
-DESCRIPTION:Varsity Boys Boys Soccer - Home - 5:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2535:7498396@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260915T170000
@@ -1292,6 +1283,15 @@ DTEND;TZID=America/New_York:20260915T190000
 SUMMARY:Bernards High School vs Delaware Valley Regional H.S. (Junior Var
  sity Boys Boys Soccer)
 DESCRIPTION:Junior Varsity Boys Boys Soccer - Home - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2535:7478014@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260915T170000
+DTEND;TZID=America/New_York:20260915T190000
+SUMMARY:Bernards High School vs Delaware Valley Regional H.S. (Varsity Bo
+ ys Boys Soccer)
+DESCRIPTION:Varsity Boys Boys Soccer - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2586:7478014@skyland-conference
@@ -2023,15 +2023,6 @@ SUMMARY:Delaware Valley Regional H.S. vs Bernards High School (Varsity Gi
 DESCRIPTION:Varsity Girls Girls Cheerleading - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2586:7511845@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260928T160000
-DTEND;TZID=America/New_York:20260928T180000
-SUMMARY:Delaware Valley Regional H.S. at Warren Hills Regional School Dis
- trict (Freshman Girls Girls Volleyball)
-DESCRIPTION:Freshman Girls Girls Volleyball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2586:7511839@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260928T160000
@@ -2048,6 +2039,15 @@ DTEND;TZID=America/New_York:20260928T180000
 SUMMARY:Delaware Valley Regional H.S. at Warren Hills Regional School Dis
  trict (Junior Varsity Boys Football)
 DESCRIPTION:Junior Varsity Boys Football - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2586:7511845@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260928T160000
+DTEND;TZID=America/New_York:20260928T180000
+SUMMARY:Delaware Valley Regional H.S. at Warren Hills Regional School Dis
+ trict (Freshman Girls Girls Volleyball)
+DESCRIPTION:Freshman Girls Girls Volleyball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102407150@skyland-conference
@@ -2780,7 +2780,7 @@ SUMMARY:Franklin High School at Delaware Valley Regional H.S. (Junior Var
 DESCRIPTION:Junior Varsity Girls Field Hockey - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:e4c74a86-dfc2-4aeb-ad88-73e225792403@skyland
+UID:bb:MountSaintMaryAcademy:43c8d66b-357c-4cb2-bec5-857fcb8a0f93@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261008T120000
@@ -2790,7 +2790,7 @@ SUMMARY:Mount Saint Mary Academy vs Delaware Valley Regional H.S. (Varsit
 DESCRIPTION:Varsity Girls Field Hockey - Home - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:d0e319bf-10fe-4785-babc-d090e250c784@skyland
+UID:bb:MountSaintMaryAcademy:1b784c5f-5832-429d-b5bc-a442aa311345@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261008T131500
@@ -2800,15 +2800,6 @@ SUMMARY:Mount Saint Mary Academy vs Delaware Valley Regional H.S. (Junior
 DESCRIPTION:Junior Varsity Girls Field Hockey - Home - 1:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2586:7441428@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261008T160000
-DTEND;TZID=America/New_York:20261008T180000
-SUMMARY:Delaware Valley Regional H.S. at Mount Saint Mary Academy (Varsit
- y Girls Field Hockey)
-DESCRIPTION:Varsity Girls Field Hockey - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2586:7502237@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261008T160000
@@ -2816,6 +2807,15 @@ DTEND;TZID=America/New_York:20261008T180000
 SUMMARY:Delaware Valley Regional H.S. vs Hillsborough Athletics (Freshman
   Girls Girls Volleyball)
 DESCRIPTION:Freshman Girls Girls Volleyball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2586:7441428@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261008T160000
+DTEND;TZID=America/New_York:20261008T180000
+SUMMARY:Delaware Valley Regional H.S. at Mount Saint Mary Academy (Varsit
+ y Girls Field Hockey)
+DESCRIPTION:Varsity Girls Field Hockey - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2586:7478112@skyland-conference
@@ -3332,21 +3332,21 @@ SUMMARY:Delaware Valley Regional H.S. at Warren Hills Regional School Dis
 DESCRIPTION:Varsity Boys Boys Soccer - Away
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2586:7336309@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-SUMMARY:Delaware Valley Regional H.S. vs College Achieve Central Charter 
- School (Varsity Girls Girls Soccer)
-DESCRIPTION:Varsity Girls Girls Soccer - Home
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2586:7335176@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:Delaware Valley Regional H.S. vs Belvidere High School (Varsity G
  irls Girls Soccer)
+DESCRIPTION:Varsity Girls Girls Soccer - Home
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2586:7336309@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Delaware Valley Regional H.S. vs College Achieve Central Charter 
+ School (Varsity Girls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Home
 END:VEVENT
 BEGIN:VEVENT
@@ -3378,15 +3378,6 @@ SUMMARY:Delaware Valley Regional H.S. vs North Plainfield Public Schools
 DESCRIPTION:Varsity Girls Girls Cheerleading - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2586:7498544@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261017T110000
-DTEND;TZID=America/New_York:20261017T130000
-SUMMARY:Delaware Valley Regional H.S. at Rutgers Preparatory School (Juni
- or Varsity Boys Boys Soccer)
-DESCRIPTION:Junior Varsity Boys Boys Soccer - Away - 11:00 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2586:7495205@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261017T110000
@@ -3394,6 +3385,15 @@ DTEND;TZID=America/New_York:20261017T130000
 SUMMARY:Delaware Valley Regional H.S. at Rutgers Preparatory School (Vars
  ity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2586:7498544@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261017T110000
+DTEND;TZID=America/New_York:20261017T130000
+SUMMARY:Delaware Valley Regional H.S. at Rutgers Preparatory School (Juni
+ or Varsity Boys Boys Soccer)
+DESCRIPTION:Junior Varsity Boys Boys Soccer - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2586:7420106@skyland-conference
@@ -3423,7 +3423,7 @@ SUMMARY:Phillipsburg High School vs Delaware Valley Regional H.S. (Varsit
 DESCRIPTION:Varsity Girls Field Hockey - Home - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:e309a9ac-7a79-44ff-a766-dc0d211540ea@skyland
+UID:bb:MountSaintMaryAcademy:11c52315-b9ec-43e6-955e-b14552e7bd37@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261019T120000
@@ -3433,7 +3433,7 @@ SUMMARY:Mount Saint Mary Academy at Delaware Valley Regional H.S. (Varsit
 DESCRIPTION:Varsity Girls Field Hockey - Away - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:76eb6e22-81e5-4c09-a9e5-09e7b8faecef@skyland
+UID:bb:MountSaintMaryAcademy:a33f1104-3a9d-4a81-bdb9-9a5be6068b24@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261019T131500
@@ -3506,7 +3506,7 @@ SUMMARY:Delaware Valley Regional H.S. at Gill St. Bernard's School (Varsi
 DESCRIPTION:Varsity Girls Girls Soccer - Away
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:8c393d6c-c890-46b2-85b6-c6f43357bdd6@skyland
+UID:bb:MountSaintMaryAcademy:25031814-91b9-46da-80ce-fde456a5c88f@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261020T120000
@@ -4518,7 +4518,7 @@ SUMMARY:Delaware Valley Regional H.S. vs Montgomery High School (Junior V
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2741:7672215@skyland-conference
+UID:ds:2741:7783398@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261216T170000
 DTEND;TZID=America/New_York:20261216T190000
@@ -5337,7 +5337,7 @@ SUMMARY:Delaware Valley Regional H.S. vs Hillsborough Athletics (Junior V
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2653:7784559@skyland-conference
+UID:ds:2653:7692626@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T170000
 DTEND;TZID=America/New_York:20270120T190000
@@ -5463,7 +5463,7 @@ SUMMARY:Delaware Valley Regional H.S. vs South Hunterdon Regional H.S. (V
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2877:7784682@skyland-conference
+UID:ds:2877:7448515@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T190000
 DTEND;TZID=America/New_York:20270121T210000
@@ -5535,7 +5535,7 @@ SUMMARY:Delaware Valley Regional H.S. vs Hunterdon Central Regional H.S.
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2665:7784782@skyland-conference
+UID:ds:2665:7556406@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270123T113000
 DTEND;TZID=America/New_York:20270123T133000
