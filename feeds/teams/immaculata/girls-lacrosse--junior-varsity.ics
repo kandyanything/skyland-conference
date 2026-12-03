@@ -206,10 +206,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:2666:7822774@skyland-conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270522
-DTEND;VALUE=DATE:20270523
+DTSTART;TZID=America/New_York:20270522T123000
+DTEND;TZID=America/New_York:20270522T143000
 SUMMARY:Immaculata High School at Morristown Beard School (Junior Varsity
   Girls Girls Lacrosse)
-DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 12:30 PM
 END:VEVENT
 END:VCALENDAR
