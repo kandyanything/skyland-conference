@@ -23,15 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ds:2617:7652925@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261210T160000
-DTEND;TZID=America/New_York:20261210T180000
-SUMMARY:Franklin High School vs Clinton Township Middle School (MS-B Girl
- s Girls Basketball)
-DESCRIPTION:MS-B Girls Girls Basketball - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2617:7782809@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T171500
@@ -111,6 +102,15 @@ DTEND;TZID=America/New_York:20270111T191500
 SUMMARY:Franklin High School at Warren Township Middle School (MS-B Girls
   Girls Basketball)
 DESCRIPTION:MS-B Girls Girls Basketball - Away - 5:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2617:7652925@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270112T160000
+DTEND;TZID=America/New_York:20270112T180000
+SUMMARY:Franklin High School vs Clinton Township Middle School (MS-B Girl
+ s Girls Basketball)
+DESCRIPTION:MS-B Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2617:7653065@skyland-conference
