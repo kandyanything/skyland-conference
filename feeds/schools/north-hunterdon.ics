@@ -1401,15 +1401,6 @@ SUMMARY:North Hunterdon High School at The Pingry School (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Tennis - Away - 8:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2665:7548609@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260924T160000
-DTEND;TZID=America/New_York:20260924T180000
-SUMMARY:Hunterdon Central Regional H.S. at North Hunterdon High School (J
- unior Varsity Girls Girls Volleyball)
-DESCRIPTION:Junior Varsity Girls Girls Volleyball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2665:7548624@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260924T160000
@@ -1417,6 +1408,15 @@ DTEND;TZID=America/New_York:20260924T180000
 SUMMARY:Hunterdon Central Regional H.S. vs North Hunterdon High School (F
  reshman Girls Girls Volleyball)
 DESCRIPTION:Freshman Girls Girls Volleyball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2665:7548609@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260924T160000
+DTEND;TZID=America/New_York:20260924T180000
+SUMMARY:Hunterdon Central Regional H.S. at North Hunterdon High School (J
+ unior Varsity Girls Girls Volleyball)
+DESCRIPTION:Junior Varsity Girls Girls Volleyball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103582653@skyland-conference
@@ -3758,7 +3758,7 @@ SUMMARY:North Hunterdon High School at TBD (Varsity Coed Track & Field -
 DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2653:7783294@skyland-conference
+UID:ds:2653:7636703@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261211T174000
 DTEND;TZID=America/New_York:20261211T194000
@@ -4600,22 +4600,22 @@ SUMMARY:Watchung Hills Regional H.S. vs North Hunterdon High School (Vars
 DESCRIPTION:Varsity Coed Coed Swimming - Home - 3:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7783849@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270107T160000
-DTEND;TZID=America/New_York:20270107T180000
-SUMMARY:Bernards High School at North Hunterdon High School (Varsity Boys
-  Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2535:7783863@skyland-conference
+UID:ds:2535:7674336@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T160000
 DTEND;TZID=America/New_York:20270107T180000
 SUMMARY:Bernards High School at North Hunterdon High School (Freshman Boy
  s Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2535:7448406@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270107T160000
+DTEND;TZID=America/New_York:20270107T180000
+SUMMARY:Bernards High School at North Hunterdon High School (Varsity Boys
+  Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2545:7783865@skyland-conference
@@ -4725,7 +4725,7 @@ SUMMARY:North Hunterdon High School at Hackettstown High School (Varsity
 DESCRIPTION:Varsity Girls Competitive Cheerleading - Away
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:437de6a0-2600-46e9-9be9-358b333a7311@skyland
+UID:bb:MountSaintMaryAcademy:3a71b609-59df-42da-b371-94af2c9d8db5@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T093000
@@ -5170,7 +5170,7 @@ SUMMARY:Hunterdon Central Regional H.S. vs North Hunterdon High School (V
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 7:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7784438@skyland-conference
+UID:ds:2535:7767428@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T143000
 DTEND;TZID=America/New_York:20270119T163000
@@ -5179,7 +5179,7 @@ SUMMARY:Bernards High School vs North Hunterdon High School (Varsity Boys
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 2:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7767430@skyland-conference
+UID:ds:2535:7784439@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T143000
 DTEND;TZID=America/New_York:20270119T163000
@@ -5638,7 +5638,7 @@ SUMMARY:Bernards High School vs North Hunterdon High School (Freshman Boy
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2545:7784851@skyland-conference
+UID:ds:2545:7692925@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T160000
 DTEND;TZID=America/New_York:20270126T180000
@@ -5665,7 +5665,7 @@ SUMMARY:North Hunterdon High School vs Ridge High School (Varsity Boys Bo
 DESCRIPTION:Varsity Boys Boys Fencing - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7784883@skyland-conference
+UID:ds:2535:7676749@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T173000
 DTEND;TZID=America/New_York:20270126T193000
