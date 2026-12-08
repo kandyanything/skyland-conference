@@ -167,15 +167,6 @@ SUMMARY:Hillsborough High School vs Rutgers Preparatory School (Junior Va
 DESCRIPTION:Junior Varsity Girls Girls Volleyball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2830:7540019@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260908T160000
-DTEND;TZID=America/New_York:20260908T180000
-SUMMARY:Ridge High School at Rutgers Preparatory School (Junior Varsity G
- irls Girls Tennis)
-DESCRIPTION:Junior Varsity Girls Girls Tennis - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2830:7441534@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260908T160000
@@ -183,6 +174,15 @@ DTEND;TZID=America/New_York:20260908T180000
 SUMMARY:Ridge High School vs Rutgers Preparatory School (Varsity Girls Gi
  rls Tennis)
 DESCRIPTION:Varsity Girls Girls Tennis - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2830:7540019@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260908T160000
+DTEND;TZID=America/New_York:20260908T180000
+SUMMARY:Ridge High School at Rutgers Preparatory School (Junior Varsity G
+ irls Girls Tennis)
+DESCRIPTION:Junior Varsity Girls Girls Tennis - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2653:7555506@skyland-conference
@@ -1239,7 +1239,7 @@ SUMMARY:Franklin High School vs Rutgers Preparatory School (Freshman Boys
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2617:7623517@skyland-conference
+UID:ds:2617:7784458@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T160000
 DTEND;TZID=America/New_York:20270119T180000
@@ -1248,7 +1248,7 @@ SUMMARY:Franklin High School at Rutgers Preparatory School (Junior Varsit
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2617:7784493@skyland-conference
+UID:ds:2617:7526668@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T171500
 DTEND;TZID=America/New_York:20270119T191500
@@ -1257,16 +1257,16 @@ SUMMARY:Franklin High School vs Rutgers Preparatory School (Junior Varsit
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2617:7448323@skyland-conference
+UID:ds:2617:7443810@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T180000
 DTEND;TZID=America/New_York:20270119T200000
-SUMMARY:Franklin High School at Rutgers Preparatory School (Varsity Girls
+SUMMARY:Franklin High School vs Rutgers Preparatory School (Varsity Girls
   Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 6:00 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2617:7784530@skyland-conference
+UID:ds:2617:7448226@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T190000
 DTEND;TZID=America/New_York:20270119T210000
@@ -1329,7 +1329,7 @@ SUMMARY:Franklin High School at Rutgers Preparatory School (Varsity Boys
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2741:7784843@skyland-conference
+UID:ds:2741:7574910@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T160000
 DTEND;TZID=America/New_York:20270126T180000
@@ -1338,7 +1338,7 @@ SUMMARY:Montgomery High School vs Rutgers Preparatory School (Junior Vars
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2741:7784875@skyland-conference
+UID:ds:2741:7448236@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T173000
 DTEND;TZID=America/New_York:20270126T193000
@@ -1347,7 +1347,7 @@ SUMMARY:Montgomery High School vs Rutgers Preparatory School (Varsity Boy
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2741:7784881@skyland-conference
+UID:ds:2741:7564637@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T173000
 DTEND;TZID=America/New_York:20270126T193000
@@ -1356,7 +1356,7 @@ SUMMARY:Montgomery High School vs Rutgers Preparatory School (Freshman Bo
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2830:7784969@skyland-conference
+UID:ds:2830:7665297@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T160000
 DTEND;TZID=America/New_York:20270128T180000
@@ -1365,7 +1365,7 @@ SUMMARY:Ridge High School at Rutgers Preparatory School (Junior Varsity G
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2830:7443831@skyland-conference
+UID:ds:2830:7448344@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T180000
 DTEND;TZID=America/New_York:20270128T200000
@@ -1472,6 +1472,15 @@ DTEND;VALUE=DATE:20270402
 SUMMARY:Hillsborough High School vs Rutgers Preparatory School (Varsity B
  oys Boys Tennis)
 DESCRIPTION:Varsity Boys Boys Tennis - Home
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106054485@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270403T110000
+DTEND;TZID=America/New_York:20270403T130000
+SUMMARY:Belvidere High School at Rutgers Preparatory School (Varsity Girl
+ s Softball)
+DESCRIPTION:Varsity Girls Softball - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102812088@skyland-conference
@@ -1618,6 +1627,15 @@ SUMMARY:Somerville High School vs Rutgers Preparatory School (Varsity Boy
 DESCRIPTION:Varsity Boys Baseball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106053640@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270415T160000
+DTEND;TZID=America/New_York:20270415T180000
+SUMMARY:Voorhees High School vs Rutgers Preparatory School (Varsity Girls
+  Softball)
+DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2666:7822762@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270415T173000
@@ -1634,6 +1652,15 @@ DTEND;VALUE=DATE:20270416
 SUMMARY:Immaculata High School vs Rutgers Preparatory School (Varsity Gir
  ls Girls Lacrosse)
 DESCRIPTION:Varsity Girls Girls Lacrosse - Home
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106053654@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270417T110000
+DTEND;TZID=America/New_York:20270417T130000
+SUMMARY:Voorhees High School vs Rutgers Preparatory School (Varsity Girls
+  Softball)
+DESCRIPTION:Varsity Girls Softball - Home - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102800677@skyland-conference
@@ -1940,6 +1967,15 @@ DTEND;TZID=America/New_York:20270513T173000
 SUMMARY:Immaculata High School vs Rutgers Preparatory School (Varsity Boy
  s Boys Golf)
 DESCRIPTION:Varsity Boys Boys Golf - Home - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106054626@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270513T160000
+DTEND;TZID=America/New_York:20270513T180000
+SUMMARY:Voorhees High School at Rutgers Preparatory School (Varsity Girls
+  Softball)
+DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2617:7542791@skyland-conference
