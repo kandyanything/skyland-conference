@@ -23,6 +23,24 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:arb:106072173@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270401T163000
+DTEND;TZID=America/New_York:20270401T183000
+SUMMARY:Watchung Hills Regional H.S. vs Bernards High School (Varsity Gir
+ ls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106072218@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270401T180000
+DTEND;TZID=America/New_York:20270401T200000
+SUMMARY:Watchung Hills Regional H.S. vs Bernards High School (Junior Vars
+ ity Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2535:7608199@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20270401
