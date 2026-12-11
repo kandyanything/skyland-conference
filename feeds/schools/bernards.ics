@@ -2989,15 +2989,6 @@ SUMMARY:Mount Saint Mary Academy vs Bernards High School (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Tennis - Home - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7441457@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261015T160000
-DTEND;TZID=America/New_York:20261015T180000
-SUMMARY:Bernards High School at Mount Saint Mary Academy (Varsity Girls G
- irls Tennis)
-DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2535:7691334@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261015T160000
@@ -3005,6 +2996,15 @@ DTEND;TZID=America/New_York:20261015T180000
 SUMMARY:Bernards High School at Montgomery High School (Varsity Girls Gir
  ls Volleyball)
 DESCRIPTION:Varsity Girls Girls Volleyball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2535:7441457@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261015T160000
+DTEND;TZID=America/New_York:20261015T180000
+SUMMARY:Bernards High School at Mount Saint Mary Academy (Varsity Girls G
+ irls Tennis)
+DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2535:7478129@skyland-conference
@@ -3080,15 +3080,6 @@ SUMMARY:Bernards High School at West Morris Central High School (Junior V
 DESCRIPTION:Junior Varsity Girls Field Hockey - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7335142@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-SUMMARY:Bernards High School vs Montgomery High School (Varsity Girls Gir
- ls Soccer)
-DESCRIPTION:Varsity Girls Girls Soccer - Home
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2535:7335237@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20261015
@@ -3096,6 +3087,15 @@ DTEND;VALUE=DATE:20261016
 SUMMARY:Bernards High School at North Hunterdon High School (Varsity Boys
   Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2535:7335142@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Bernards High School vs Montgomery High School (Varsity Girls Gir
+ ls Soccer)
+DESCRIPTION:Varsity Girls Girls Soccer - Home
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2741:7335142@skyland-conference
@@ -3566,13 +3566,22 @@ SUMMARY:Bernards High School at Oak Knoll High School (Varsity Girls Girl
 DESCRIPTION:Varsity Girls Girls Ice Hockey - Away - 4:10 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7735131@skyland-conference
+UID:ds:2535:7782629@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261203T181500
 DTEND;TZID=America/New_York:20261203T201500
 SUMMARY:Bernards High School at Hanover Park High School (Varsity Coed Co
  ed Ice Hockey)
 DESCRIPTION:Varsity Coed Coed Ice Hockey - Away - 6:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2535:7783263@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261208T160000
+DTEND;TZID=America/New_York:20261208T180000
+SUMMARY:Bernards High School at Immaculata High School (Varsity Boys Boys
+  Fencing)
+DESCRIPTION:Varsity Boys Boys Fencing - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2535:7782712@skyland-conference
@@ -3611,15 +3620,6 @@ SUMMARY:Bernards High School at Hackettstown High School (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7783263@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261208T160000
-DTEND;TZID=America/New_York:20261208T180000
-SUMMARY:Bernards High School at Immaculata High School (Varsity Boys Boys
-  Fencing)
-DESCRIPTION:Varsity Boys Boys Fencing - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2535:7697697@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T161500
@@ -3638,7 +3638,7 @@ SUMMARY:Bernards High School at Hackettstown High School (Junior Varsity
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7676364@skyland-conference
+UID:ds:2535:7782731@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T173000
 DTEND;TZID=America/New_York:20261208T193000
@@ -3908,7 +3908,7 @@ SUMMARY:Bernards High School vs Voorhees High School (Varsity Girls Girls
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7783394@skyland-conference
+UID:ds:2535:7736045@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261216T160000
 DTEND;TZID=America/New_York:20261216T180000
@@ -4593,6 +4593,15 @@ SUMMARY:Mount Saint Mary Academy vs Bernards High School (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Swimming - Home - 9:30 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2535:7784088@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270112T143000
+DTEND;TZID=America/New_York:20270112T163000
+SUMMARY:Bernards High School at Mount Saint Mary Academy (Varsity Girls G
+ irls Swimming)
+DESCRIPTION:Varsity Girls Girls Swimming - Away - 2:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2535:7706469@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T143000
@@ -4602,13 +4611,13 @@ SUMMARY:Bernards High School at Mount Saint Mary Academy (Varsity Boys Bo
 DESCRIPTION:Varsity Boys Boys Swimming - Away - 2:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7706472@skyland-conference
+UID:ds:2535:7784119@skyland-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270112T143000
-DTEND;TZID=America/New_York:20270112T163000
-SUMMARY:Bernards High School at Mount Saint Mary Academy (Varsity Girls G
- irls Swimming)
-DESCRIPTION:Varsity Girls Girls Swimming - Away - 2:30 PM
+DTSTART;TZID=America/New_York:20270112T160000
+DTEND;TZID=America/New_York:20270112T180000
+SUMMARY:Bernards High School vs Delaware Valley Regional H.S. (Freshman B
+ oys Boys Basketball)
+DESCRIPTION:Freshman Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2535:7692922@skyland-conference
@@ -4618,15 +4627,6 @@ DTEND;TZID=America/New_York:20270112T180000
 SUMMARY:Bernards High School at Bound Brook High School (Junior Varsity G
  irls Girls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2535:7784119@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270112T160000
-DTEND;TZID=America/New_York:20270112T180000
-SUMMARY:Bernards High School vs Delaware Valley Regional H.S. (Freshman B
- oys Boys Basketball)
-DESCRIPTION:Freshman Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2586:7784119@skyland-conference
@@ -5332,7 +5332,7 @@ SUMMARY:Bernards High School vs North Hunterdon High School (Freshman Boy
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7713073@skyland-conference
+UID:ds:2535:7784873@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T171500
 DTEND;TZID=America/New_York:20270126T191500
@@ -5377,7 +5377,7 @@ SUMMARY:Bernards High School at Immaculata High School (Varsity Girls Gir
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7734884@skyland-conference
+UID:ds:2535:7784942@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270127T180000
 DTEND;TZID=America/New_York:20270127T200000
