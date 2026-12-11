@@ -2347,15 +2347,6 @@ SUMMARY:Bernards High School at Hillside High School (Varsity Boys Footba
 DESCRIPTION:Varsity Boys Football - Away - 2:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7441419@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261005T160000
-DTEND;TZID=America/New_York:20261005T180000
-SUMMARY:Bernards High School at Belvidere High School (Varsity Girls Fiel
- d Hockey)
-DESCRIPTION:Varsity Girls Field Hockey - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2535:7673615@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261005T160000
@@ -2363,6 +2354,15 @@ DTEND;TZID=America/New_York:20261005T180000
 SUMMARY:Bernards High School at Hanover Park High School (Freshman Boys B
  oys Soccer)
 DESCRIPTION:Freshman Boys Boys Soccer - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2535:7441419@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261005T160000
+DTEND;TZID=America/New_York:20261005T180000
+SUMMARY:Bernards High School at Belvidere High School (Varsity Girls Fiel
+ d Hockey)
+DESCRIPTION:Varsity Girls Field Hockey - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2535:7585759@skyland-conference
@@ -2969,7 +2969,7 @@ SUMMARY:Bernards High School at Boonton High School (Varsity Girls Girls
 DESCRIPTION:Varsity Girls Girls Soccer - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:4b65d910-e525-4805-8606-36ce1ac2670d@skyland
+UID:bb:MountSaintMaryAcademy:505c26e2-ed03-43c7-8da3-45ab582ac456@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261015T120000
@@ -2979,7 +2979,7 @@ SUMMARY:Mount Saint Mary Academy at Bernards High School (Junior Varsity
 DESCRIPTION:Junior Varsity Girls Girls Tennis - Away - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:11b3e967-8d5f-4b63-ba64-10e5731fc3cd@skyland
+UID:bb:MountSaintMaryAcademy:354e90e1-bad1-428e-b893-8ec8b9b25fda@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261015T120000
@@ -3376,7 +3376,7 @@ SUMMARY:Bernards High School at Summit High School (Varsity Girls Girls C
 DESCRIPTION:Varsity Girls Girls Cheerleading - Away - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:e826f0c5-d9bb-4c1c-af54-9f7fe1d17d88@skyland
+UID:bb:MountSaintMaryAcademy:c42bdcb9-afe5-4ad0-9a01-d060feb5a2ac@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261026T121500
@@ -3386,7 +3386,7 @@ SUMMARY:Mount Saint Mary Academy vs Bernards High School (Varsity Girls F
 DESCRIPTION:Varsity Girls Field Hockey - Home - 12:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:a04c9eb6-3de9-46b8-81e3-bdf0c60a3bcc@skyland
+UID:bb:MountSaintMaryAcademy:ee14e884-4957-4736-98cd-937e64998096@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261026T133000
@@ -3728,22 +3728,22 @@ SUMMARY:Watchung Hills Regional H.S. at Bernards High School (Varsity Coe
 DESCRIPTION:Varsity Coed Coed Fencing - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7643243@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261212T150000
-DTEND;TZID=America/New_York:20261212T170000
-SUMMARY:Bernards High School at Randolph High School (Varsity Girls Girls
-  Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2535:7782896@skyland-conference
+UID:ds:2535:7669379@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T150000
 DTEND;TZID=America/New_York:20261212T170000
 SUMMARY:Bernards High School at Randolph High School (Junior Varsity Girl
  s Girls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2535:7782895@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261212T150000
+DTEND;TZID=America/New_York:20261212T170000
+SUMMARY:Bernards High School at Randolph High School (Varsity Girls Girls
+  Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2535:7782839@skyland-conference
@@ -3782,13 +3782,31 @@ SUMMARY:Bernards High School vs West Morris Mendham High School (Varsity
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 2:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7782910@skyland-conference
+UID:ds:2535:7735240@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261214T163000
 DTEND;TZID=America/New_York:20261214T183000
 SUMMARY:Bernards High School at Morris Knolls High School (Varsity Coed C
  oed Ice Hockey)
 DESCRIPTION:Varsity Coed Coed Ice Hockey - Away - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2535:7674300@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261215T160000
+DTEND;TZID=America/New_York:20261215T180000
+SUMMARY:Bernards High School at Watchung Hills Regional H.S. (Freshman Bo
+ ys Boys Basketball)
+DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2535:7706305@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261215T160000
+DTEND;TZID=America/New_York:20261215T180000
+SUMMARY:Bernards High School vs Voorhees High School (Junior Varsity Girl
+ s Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2535:7783332@skyland-conference
@@ -3809,31 +3827,13 @@ SUMMARY:Bernards High School at Somerville High School (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Fencing - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7783337@skyland-conference
+UID:ds:2535:7706310@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T160000
 DTEND;TZID=America/New_York:20261215T180000
 SUMMARY:Bernards High School at Somerville High School (Varsity Girls Gir
  ls Fencing)
 DESCRIPTION:Varsity Girls Girls Fencing - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2535:7674300@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261215T160000
-DTEND;TZID=America/New_York:20261215T180000
-SUMMARY:Bernards High School at Watchung Hills Regional H.S. (Freshman Bo
- ys Boys Basketball)
-DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2535:7706305@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261215T160000
-DTEND;TZID=America/New_York:20261215T180000
-SUMMARY:Bernards High School vs Voorhees High School (Junior Varsity Girl
- s Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2535:7783359@skyland-conference
@@ -3863,15 +3863,6 @@ SUMMARY:Watchung Hills Regional H.S. vs Bernards High School (Varsity Boy
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7783367@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261215T173000
-DTEND;TZID=America/New_York:20261215T193000
-SUMMARY:Bernards High School at Watchung Hills Regional H.S. (Freshman Bo
- ys Boys Basketball)
-DESCRIPTION:Freshman Boys Boys Basketball - Away - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2535:7783360@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T173000
@@ -3879,6 +3870,15 @@ DTEND;TZID=America/New_York:20261215T193000
 SUMMARY:Bernards High School vs Voorhees High School (Varsity Girls Girls
   Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2535:7783367@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261215T173000
+DTEND;TZID=America/New_York:20261215T193000
+SUMMARY:Bernards High School at Watchung Hills Regional H.S. (Freshman Bo
+ ys Boys Basketball)
+DESCRIPTION:Freshman Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2535:7448397@skyland-conference
@@ -3899,13 +3899,22 @@ SUMMARY:Watchung Hills Regional H.S. vs Bernards High School (Junior Vars
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7443879@skyland-conference
+UID:ds:2535:7783374@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T180000
 DTEND;TZID=America/New_York:20261215T200000
 SUMMARY:Bernards High School vs Voorhees High School (Varsity Girls Girls
   Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2535:7849600@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261216T160000
+DTEND;TZID=America/New_York:20261216T180000
+SUMMARY:Bernards High School at Phillipsburg High School (Varsity Girls G
+ irls Swimming)
+DESCRIPTION:Varsity Girls Girls Swimming - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2535:7783394@skyland-conference
@@ -3917,16 +3926,7 @@ SUMMARY:Bernards High School at Phillipsburg High School (Varsity Boys Bo
 DESCRIPTION:Varsity Boys Boys Swimming - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7736048@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261216T160000
-DTEND;TZID=America/New_York:20261216T180000
-SUMMARY:Bernards High School at Phillipsburg High School (Varsity Girls G
- irls Swimming)
-DESCRIPTION:Varsity Girls Girls Swimming - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2535:7526658@skyland-conference
+UID:ds:2535:7783399@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261216T180000
 DTEND;TZID=America/New_York:20261216T200000
@@ -4142,7 +4142,7 @@ SUMMARY:Bernards High School at Manville High School (Junior Varsity Boys
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7783507@skyland-conference
+UID:ds:2535:7676512@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261221T173000
 DTEND;TZID=America/New_York:20261221T193000
@@ -4160,15 +4160,6 @@ SUMMARY:Manville High School vs Bernards High School (Varsity Boys Boys B
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7783511@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261222T143000
-DTEND;TZID=America/New_York:20261222T163000
-SUMMARY:Bernards High School vs Watchung Hills Regional H.S. (Varsity Boy
- s Boys Swimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Home - 2:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2535:7735976@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T143000
@@ -4176,6 +4167,15 @@ DTEND;TZID=America/New_York:20261222T163000
 SUMMARY:Bernards High School vs Watchung Hills Regional H.S. (Varsity Gir
  ls Girls Swimming)
 DESCRIPTION:Varsity Girls Girls Swimming - Home - 2:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2535:7735972@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261222T143000
+DTEND;TZID=America/New_York:20261222T163000
+SUMMARY:Bernards High School vs Watchung Hills Regional H.S. (Varsity Boy
+ s Boys Swimming)
+DESCRIPTION:Varsity Boys Boys Swimming - Home - 2:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105543093@skyland-conference
@@ -4232,7 +4232,7 @@ SUMMARY:Hunterdon Central Regional H.S. vs Bernards High School (Varsity
 DESCRIPTION:Varsity Girls Girls Fencing - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7706360@skyland-conference
+UID:ds:2535:7783093@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T173000
 DTEND;TZID=America/New_York:20261222T193000
@@ -4241,7 +4241,7 @@ SUMMARY:Bernards High School at Mountain Lakes High School (Varsity Girls
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7734609@skyland-conference
+UID:ds:2535:7783546@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261223T140000
 DTEND;TZID=America/New_York:20261223T160000
@@ -4367,7 +4367,7 @@ SUMMARY:Bernards High School at Somerville High School (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7783802@skyland-conference
+UID:ds:2535:7706446@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T160000
 DTEND;TZID=America/New_York:20270106T180000
@@ -4376,7 +4376,7 @@ SUMMARY:Bernards High School at The Pingry School (Varsity Girls Girls Fe
 DESCRIPTION:Varsity Girls Girls Fencing - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7698482@skyland-conference
+UID:ds:2535:7783801@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T160000
 DTEND;TZID=America/New_York:20270106T180000
@@ -4583,7 +4583,7 @@ SUMMARY:Bernards High School at Jonathan Dayton High School (Varsity Boys
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:80e090a6-8923-4d3b-a72e-eaf4ac23b83b@skyland
+UID:bb:MountSaintMaryAcademy:8371c47d-c9fb-4d95-a70a-14ab3bc48267@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T093000
@@ -4692,7 +4692,7 @@ SUMMARY:Bernards High School at Ridge High School (Varsity Boys Boys Wres
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7784176@skyland-conference
+UID:ds:2535:7706459@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T183000
 DTEND;TZID=America/New_York:20270112T203000
@@ -5197,6 +5197,15 @@ SUMMARY:Bernards High School at Madison High School (Varsity Coed Coed Ic
 DESCRIPTION:Varsity Coed Coed Ice Hockey - Away - 6:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2535:7784676@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270121T183000
+DTEND;TZID=America/New_York:20270121T203000
+SUMMARY:Bernards High School at West Morris Central High School (Varsity 
+ Girls Girls Fencing)
+DESCRIPTION:Varsity Girls Girls Fencing - Away - 6:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2535:7698492@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T183000
@@ -5204,15 +5213,6 @@ DTEND;TZID=America/New_York:20270121T203000
 SUMMARY:Bernards High School at West Morris Central High School (Varsity 
  Boys Boys Fencing)
 DESCRIPTION:Varsity Boys Boys Fencing - Away - 6:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2535:7708087@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270121T183000
-DTEND;TZID=America/New_York:20270121T203000
-SUMMARY:Bernards High School at West Morris Central High School (Varsity 
- Girls Girls Fencing)
-DESCRIPTION:Varsity Girls Girls Fencing - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2535:7448418@skyland-conference
@@ -5242,15 +5242,6 @@ SUMMARY:Bernards High School at Madison High School (Varsity Coed Coed Ic
 DESCRIPTION:Varsity Coed Coed Ice Hockey - Away - 8:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7784716@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270122T183000
-DTEND;TZID=America/New_York:20270122T203000
-SUMMARY:Bernards High School vs Montgomery High School (Varsity Girls Gir
- ls Fencing)
-DESCRIPTION:Varsity Girls Girls Fencing - Home - 6:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2535:7708192@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270122T183000
@@ -5258,6 +5249,15 @@ DTEND;TZID=America/New_York:20270122T203000
 SUMMARY:Bernards High School at Bergenfield High School (Varsity Boys Boy
  s Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2535:7779539@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270122T183000
+DTEND;TZID=America/New_York:20270122T203000
+SUMMARY:Bernards High School vs Montgomery High School (Varsity Girls Gir
+ ls Fencing)
+DESCRIPTION:Varsity Girls Girls Fencing - Home - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2535:7779534@skyland-conference
@@ -5296,7 +5296,7 @@ SUMMARY:Bernards High School at West Morris Mendham High School (Freshman
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7708447@skyland-conference
+UID:ds:2535:7784801@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270123T163000
 DTEND;TZID=America/New_York:20270123T183000
@@ -5332,7 +5332,7 @@ SUMMARY:Bernards High School vs North Hunterdon High School (Freshman Boy
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7713073@skyland-conference
+UID:ds:2535:7784873@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T171500
 DTEND;TZID=America/New_York:20270126T191500
@@ -5368,7 +5368,7 @@ SUMMARY:Bernards High School vs North Hunterdon High School (Varsity Boys
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7713068@skyland-conference
+UID:ds:2535:7784913@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T190000
 DTEND;TZID=America/New_York:20270126T210000
@@ -5377,7 +5377,7 @@ SUMMARY:Bernards High School at Immaculata High School (Varsity Girls Gir
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7734884@skyland-conference
+UID:ds:2535:7784942@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270127T180000
 DTEND;TZID=America/New_York:20270127T200000
