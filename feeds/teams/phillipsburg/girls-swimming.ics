@@ -23,7 +23,7 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ds:2535:7736048@skyland-conference
+UID:ds:2535:7849600@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261216T160000
 DTEND;TZID=America/New_York:20261216T180000
@@ -41,7 +41,7 @@ SUMMARY:Hillsborough High School vs Phillipsburg High School (Varsity Gir
 DESCRIPTION:Varsity Girls Girls Swimming - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:e27383a7-6ec8-442d-9fc7-deb1d8c07ba8@skyland
+UID:bb:MountSaintMaryAcademy:e25d22cd-b4e7-46f7-81e6-626aa4c275d8@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T110000
@@ -49,6 +49,15 @@ DTEND;TZID=America/New_York:20270107T130000
 SUMMARY:Mount Saint Mary Academy at Phillipsburg High School (Varsity Gir
  ls Girls Swimming)
 DESCRIPTION:Varsity Girls Girls Swimming - Away - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106108143@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270107T160000
+DTEND;TZID=America/New_York:20270107T180000
+SUMMARY:Phillipsburg High School vs Mount Saint Mary Academy (Varsity Gir
+ ls Girls Swimming)
+DESCRIPTION:Varsity Girls Girls Swimming - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104564881@skyland-conference
