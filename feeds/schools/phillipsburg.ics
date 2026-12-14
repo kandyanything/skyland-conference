@@ -2467,15 +2467,6 @@ SUMMARY:Hillsborough High School at Phillipsburg High School (Varsity Boy
 DESCRIPTION:Varsity Boys Boys Cross Country - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2665:7544048@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261013T100000
-DTEND;TZID=America/New_York:20261013T120000
-SUMMARY:Hunterdon Central Regional H.S. at Phillipsburg High School (Vars
- ity Boys Boys Cross Country)
-DESCRIPTION:Varsity Boys Boys Cross Country - Away - 10:00 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2665:7544096@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261013T100000
@@ -2483,6 +2474,15 @@ DTEND;TZID=America/New_York:20261013T120000
 SUMMARY:Hunterdon Central Regional H.S. at Phillipsburg High School (Vars
  ity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2665:7544048@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261013T100000
+DTEND;TZID=America/New_York:20261013T120000
+SUMMARY:Hunterdon Central Regional H.S. at Phillipsburg High School (Vars
+ ity Boys Boys Cross Country)
+DESCRIPTION:Varsity Boys Boys Cross Country - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103734636@skyland-conference
@@ -4252,13 +4252,13 @@ SUMMARY:Franklin High School at Phillipsburg High School (Junior Varsity
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102265239@skyland-conference
+UID:ds:2617:7783749@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T173000
 DTEND;TZID=America/New_York:20270105T193000
-SUMMARY:Phillipsburg High School vs Franklin High School (Junior Varsity 
+SUMMARY:Franklin High School at Phillipsburg High School (Junior Varsity 
  Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102152198@skyland-conference
@@ -4270,7 +4270,7 @@ SUMMARY:Phillipsburg High School at Gill St. Bernard's School (Varsity Bo
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2617:7443786@skyland-conference
+UID:ds:2617:7783769@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T180000
 DTEND;TZID=America/New_York:20270105T200000
@@ -4297,7 +4297,7 @@ SUMMARY:Phillipsburg High School vs Paramus Catholic High School (Varsity
 DESCRIPTION:Varsity Girls Girls Wrestling - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:0c5559e2-3444-47a3-ae50-51cba8007a0f@skyland
+UID:bb:MountSaintMaryAcademy:39a298f5-f146-4f3e-be81-a048a01b8e32@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T110000
@@ -4307,6 +4307,15 @@ SUMMARY:Mount Saint Mary Academy at Phillipsburg High School (Varsity Gir
 DESCRIPTION:Varsity Girls Girls Swimming - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2877:7844000@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270107T153000
+DTEND;TZID=America/New_York:20270107T173000
+SUMMARY:South Hunterdon Regional H.S. at Phillipsburg High School (Varsit
+ y Girls Girls Bowling)
+DESCRIPTION:Varsity Girls Girls Bowling - Away - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2877:7429432@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T153000
@@ -4314,15 +4323,6 @@ DTEND;TZID=America/New_York:20270107T173000
 SUMMARY:South Hunterdon Regional H.S. at Phillipsburg High School (Varsit
  y Boys Boys Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2877:7728196@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270107T153000
-DTEND;TZID=America/New_York:20270107T173000
-SUMMARY:South Hunterdon Regional H.S. at Phillipsburg High School (Varsit
- y Girls Girls Bowling)
-DESCRIPTION:Varsity Girls Girls Bowling - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102265062@skyland-conference
@@ -4889,7 +4889,7 @@ SUMMARY:Belvidere High School at Phillipsburg High School (Varsity Boys B
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2653:7784474@skyland-conference
+UID:ds:2653:7719743@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T160000
 DTEND;TZID=America/New_York:20270119T180000
@@ -5059,7 +5059,7 @@ SUMMARY:Phillipsburg High School at Parkland High School (Junior Varsity
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 6:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2830:7448334@skyland-conference
+UID:ds:2830:7784678@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T190000
 DTEND;TZID=America/New_York:20270121T210000
@@ -5130,7 +5130,7 @@ SUMMARY:Phillipsburg High School at West Essex High School (Varsity Boys
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:8a615694-4183-4eb1-9114-a40e74131deb@skyland
+UID:bb:MountSaintMaryAcademy:29d677b8-89f5-446a-8bae-4b4d6a5a1863@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T113000
@@ -5140,7 +5140,7 @@ SUMMARY:Mount Saint Mary Academy vs Phillipsburg High School (Junior Vars
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:dbe83a90-f605-4542-9fa3-08ed9aae86f2@skyland
+UID:bb:MountSaintMaryAcademy:ada4bd76-7645-447a-9800-6366bdee4f3e@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T130000
