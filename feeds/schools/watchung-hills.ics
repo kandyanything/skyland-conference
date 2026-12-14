@@ -809,15 +809,6 @@ SUMMARY:Watchung Hills Regional H.S. vs Montgomery High School (Junior Va
 DESCRIPTION:Junior Varsity Girls Field Hockey - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2665:7477984@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260909T160000
-DTEND;TZID=America/New_York:20260909T180000
-SUMMARY:Hunterdon Central Regional H.S. at Watchung Hills Regional H.S. (
- Varsity Boys Boys Soccer)
-DESCRIPTION:Varsity Boys Boys Soccer - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2665:7548203@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260909T160000
@@ -834,6 +825,15 @@ DTEND;TZID=America/New_York:20260909T180000
 SUMMARY:Hunterdon Central Regional H.S. at Watchung Hills Regional H.S. (
  Freshman Boys Boys Soccer)
 DESCRIPTION:Freshman Boys Boys Soccer - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2665:7477984@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260909T160000
+DTEND;TZID=America/New_York:20260909T180000
+SUMMARY:Hunterdon Central Regional H.S. at Watchung Hills Regional H.S. (
+ Varsity Boys Boys Soccer)
+DESCRIPTION:Varsity Boys Boys Soccer - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2665:7605124@skyland-conference
@@ -3222,7 +3222,7 @@ SUMMARY:Hunterdon Central Regional H.S. vs Watchung Hills Regional H.S. (
 DESCRIPTION:Varsity Girls Girls Soccer - Home
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:e0ac3aac-5b36-4262-9682-b6ec3d38bdcd@skyland
+UID:bb:MountSaintMaryAcademy:1f6ec0e3-da49-464e-9919-9142b6dc564d@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261017T060000
@@ -4381,7 +4381,7 @@ SUMMARY:Watchung Hills Regional H.S. at Franklin High School (Varsity Gir
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:297a6086-80a8-4697-b007-1af48cef62ac@skyland
+UID:bb:MountSaintMaryAcademy:ec814426-7c28-475e-8cd6-594eab76d6ed@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261216T093000
@@ -5020,7 +5020,7 @@ SUMMARY:Watchung Hills Regional H.S. at Hillsborough High School (Varsity
 DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2741:7582758@skyland-conference
+UID:ds:2741:7783713@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T160000
 DTEND;TZID=America/New_York:20270105T180000
@@ -5092,7 +5092,7 @@ SUMMARY:Delaware Valley Regional H.S. vs Watchung Hills Regional H.S. (Va
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2741:7783771@skyland-conference
+UID:ds:2741:7443788@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T180000
 DTEND;TZID=America/New_York:20270105T200000
@@ -5560,7 +5560,7 @@ SUMMARY:Watchung Hills Regional H.S. vs West Windsor-Plainsboro High Scho
 DESCRIPTION:Varsity Coed Coed Fencing - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2741:7784208@skyland-conference
+UID:ds:2741:7672277@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270113T170000
 DTEND;TZID=America/New_York:20270113T190000
@@ -5677,7 +5677,7 @@ SUMMARY:Watchung Hills Regional H.S. at Bernards High School (Junior Vars
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2535:7784320@skyland-conference
+UID:ds:2535:7448412@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T190000
 DTEND;TZID=America/New_York:20270114T210000
@@ -5954,7 +5954,7 @@ SUMMARY:Watchung Hills Regional H.S. at Hunterdon Central Reg. High Schoo
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:ac53cf9d-a872-4c19-a7a9-c1c3f395eb3c@skyland
+UID:bb:MountSaintMaryAcademy:a6122f09-5d7d-49d5-9908-65f2b8e02c98@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T113000
@@ -5964,7 +5964,7 @@ SUMMARY:Mount Saint Mary Academy vs Watchung Hills Regional H.S. (Junior
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:1e94d448-19b6-417f-90ee-376aea5dcda0@skyland
+UID:bb:MountSaintMaryAcademy:f5bb5eb2-707a-4aa7-879e-59b44e43f7a2@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T130000
@@ -6252,6 +6252,15 @@ SUMMARY:Watchung Hills Regional H.S. at Oak Knoll School of the Holy Chil
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2741:7669019@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270126T151500
+DTEND;TZID=America/New_York:20270126T171500
+SUMMARY:Montgomery High School at Watchung Hills Regional H.S. (Varsity B
+ oys Boys Swimming)
+DESCRIPTION:Varsity Boys Boys Swimming - Away - 3:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2741:7666252@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T151500
@@ -6259,15 +6268,6 @@ DTEND;TZID=America/New_York:20270126T171500
 SUMMARY:Montgomery High School at Watchung Hills Regional H.S. (Varsity G
  irls Girls Swimming)
 DESCRIPTION:Varsity Girls Girls Swimming - Away - 3:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2741:7784834@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270126T151500
-DTEND;TZID=America/New_York:20270126T171500
-SUMMARY:Montgomery High School at Watchung Hills Regional H.S. (Varsity B
- oys Boys Swimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Away - 3:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104372313@skyland-conference
