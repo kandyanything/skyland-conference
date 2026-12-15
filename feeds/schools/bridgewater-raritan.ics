@@ -3539,15 +3539,6 @@ SUMMARY:Hillsborough High School at Bridgewater-Raritan High School (Juni
 DESCRIPTION:Junior Varsity Girls Girls Soccer - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2549:7478137@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261021T161500
-DTEND;TZID=America/New_York:20261021T181500
-SUMMARY:Bridgewater-Raritan High School at Hillsborough Athletics (Varsit
- y Boys Boys Soccer)
-DESCRIPTION:Varsity Boys Boys Soccer - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2549:7508800@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261021T161500
@@ -3555,6 +3546,15 @@ DTEND;TZID=America/New_York:20261021T181500
 SUMMARY:Bridgewater-Raritan High School at Hillsborough Athletics (Junior
   Varsity Boys Boys Soccer)
 DESCRIPTION:Junior Varsity Boys Boys Soccer - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2549:7478137@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261021T161500
+DTEND;TZID=America/New_York:20261021T181500
+SUMMARY:Bridgewater-Raritan High School at Hillsborough Athletics (Varsit
+ y Boys Boys Soccer)
+DESCRIPTION:Varsity Boys Boys Soccer - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2549:7551918@skyland-conference
@@ -3656,7 +3656,7 @@ SUMMARY:Bridgewater-Raritan High School at Ridge High School (Varsity Gir
 DESCRIPTION:Varsity Girls Field Hockey - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:55a3c46b-26c4-478c-8a4b-5c237d8ab2e3@skyland
+UID:bb:MountSaintMaryAcademy:8a92348c-c9cc-4354-afb7-8bde09ea2f4b@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261022T123000
@@ -4351,7 +4351,7 @@ SUMMARY:Bridgewater-Raritan High School at Hunterdon Central Regional H.S
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 3:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2665:7709268@skyland-conference
+UID:ds:2665:7783282@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T151500
 DTEND;TZID=America/New_York:20261210T171500
@@ -4882,13 +4882,13 @@ SUMMARY:Bridgewater-Raritan High School at Moorestown High School (Junior
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2549:7722838@skyland-conference
+UID:ds:2549:7783024@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T113000
 DTEND;TZID=America/New_York:20261219T133000
-SUMMARY:Bridgewater-Raritan High School vs TBA NJ (Junior Varsity Girls G
- irls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 11:30 AM
+SUMMARY:Bridgewater-Raritan High School vs Middlesex High School (Varsity
+  Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2549:7544055@skyland-conference
@@ -5629,7 +5629,7 @@ SUMMARY:Bridgewater-Raritan High School at Hopatcong High School (Varsity
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2549:7723622@skyland-conference
+UID:ds:2549:7784038@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T161500
 DTEND;TZID=America/New_York:20270109T181500
@@ -5647,15 +5647,6 @@ SUMMARY:Watchung Hills Regional H.S. at Bridgewater-Raritan High School (
 DESCRIPTION:Varsity Girls Competitive Cheerleading - Away
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2549:7769407@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270111T160000
-DTEND;TZID=America/New_York:20270111T180000
-SUMMARY:Bridgewater-Raritan High School at North Hunterdon High School (V
- arsity Coed Unified Sports Basketball)
-DESCRIPTION:Varsity Coed Unified Sports Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2549:7758552@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T160000
@@ -5665,7 +5656,16 @@ SUMMARY:Bridgewater-Raritan High School vs Ridge High School (Varsity Coe
 DESCRIPTION:Varsity Coed Unified Sports Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:e757b5c4-64b6-4717-9f09-f9668fff7fe7@skyland
+UID:ds:2549:7769407@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270111T160000
+DTEND;TZID=America/New_York:20270111T180000
+SUMMARY:Bridgewater-Raritan High School at North Hunterdon High School (V
+ arsity Coed Unified Sports Basketball)
+DESCRIPTION:Varsity Coed Unified Sports Basketball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:bb:MountSaintMaryAcademy:cf481e1f-ac78-4ea4-9cbe-1cc10c4889d5@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T110000
@@ -5684,7 +5684,7 @@ SUMMARY:Bridgewater-Raritan High School at Phillipsburg High School (Juni
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:6d9b10ea-9080-477d-98f9-42bbf1d21e20@skyland
+UID:bb:MountSaintMaryAcademy:e8766335-e7d0-42de-9ca1-482378c17689@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T123000
@@ -5703,7 +5703,7 @@ SUMMARY:Bridgewater-Raritan High School at College Achieve Central Charte
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2549:7784095@skyland-conference
+UID:ds:2549:7758699@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T153000
 DTEND;TZID=America/New_York:20270112T173000
@@ -5793,15 +5793,6 @@ SUMMARY:Phillipsburg High School vs Bridgewater-Raritan High School (Juni
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2549:7448312@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270112T173000
-DTEND;TZID=America/New_York:20270112T193000
-SUMMARY:Bridgewater-Raritan High School vs Mount Saint Mary Academy (Vars
- ity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2549:7723585@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T173000
@@ -5811,7 +5802,16 @@ SUMMARY:Bridgewater-Raritan High School at Phillipsburg High School (Juni
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2549:7784182@skyland-conference
+UID:ds:2549:7784143@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270112T173000
+DTEND;TZID=America/New_York:20270112T193000
+SUMMARY:Bridgewater-Raritan High School vs Mount Saint Mary Academy (Vars
+ ity Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2549:7723590@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T210000
@@ -5820,7 +5820,7 @@ SUMMARY:Bridgewater-Raritan High School at Phillipsburg High School (Vars
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2549:7784184@skyland-conference
+UID:ds:2549:7765796@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270113T150000
 DTEND;TZID=America/New_York:20270113T170000
@@ -5838,7 +5838,7 @@ SUMMARY:Bridgewater-Raritan High School at South Brunswick High School (V
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2549:7784199@skyland-conference
+UID:ds:2549:7727945@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270113T160000
 DTEND;TZID=America/New_York:20270113T180000
@@ -5874,7 +5874,7 @@ SUMMARY:Bridgewater-Raritan High School at Phillipsburg High School (Juni
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2549:7448317@skyland-conference
+UID:ds:2549:7784218@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270113T180000
 DTEND;TZID=America/New_York:20270113T200000
@@ -5901,7 +5901,7 @@ SUMMARY:Bridgewater-Raritan High School at Phillipsburg High School (Vars
 DESCRIPTION:Varsity Girls Girls Wrestling - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2549:7581036@skyland-conference
+UID:ds:2549:7784241@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T153000
 DTEND;TZID=America/New_York:20270114T173000
@@ -5946,7 +5946,7 @@ SUMMARY:Bridgewater-Raritan High School vs Hunterdon Central Regional H.S
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2549:7784291@skyland-conference
+UID:ds:2549:7645590@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T173000
 DTEND;TZID=America/New_York:20270114T193000
