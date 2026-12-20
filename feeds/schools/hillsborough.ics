@@ -2453,15 +2453,6 @@ SUMMARY:Hillsborough High School at Colonia High School (Junior Varsity B
 DESCRIPTION:Junior Varsity Boys Football - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2653:7585986@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261005T160000
-DTEND;TZID=America/New_York:20261005T180000
-SUMMARY:Hillsborough High School at Clinton Township Middle School (Boys 
- (MS - VARSITY) Soccer)
-DESCRIPTION:Boys (MS - VARSITY) Soccer - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2653:7582629@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261005T160000
@@ -2478,6 +2469,15 @@ DTEND;TZID=America/New_York:20261005T180000
 SUMMARY:Hillsborough High School vs Delaware Valley Regional H.S. (Freshm
  an Boys Boys Soccer)
 DESCRIPTION:Freshman Boys Boys Soccer - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2653:7585986@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261005T160000
+DTEND;TZID=America/New_York:20261005T180000
+SUMMARY:Hillsborough High School at Clinton Township Middle School (Boys 
+ (MS - VARSITY) Soccer)
+DESCRIPTION:Boys (MS - VARSITY) Soccer - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2653:7565356@skyland-conference
@@ -2606,6 +2606,24 @@ SUMMARY:Hillsborough High School at Voorhees High School (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Soccer - Away
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2653:7579463@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261007T160000
+DTEND;TZID=America/New_York:20261007T180000
+SUMMARY:Hillsborough High School at South Hunterdon Regional H.S. (Girls 
+ (MS - JV) Field Hockey)
+DESCRIPTION:Girls (MS - JV) Field Hockey - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2653:7585974@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261007T160000
+DTEND;TZID=America/New_York:20261007T180000
+SUMMARY:Hillsborough High School at William Annin Middle School (Girls (M
+ S - VARSITY) Soccer)
+DESCRIPTION:Girls (MS - VARSITY) Soccer - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2653:7585987@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261007T160000
@@ -2631,24 +2649,6 @@ DTEND;TZID=America/New_York:20261007T180000
 SUMMARY:Hillsborough High School at Rutgers Preparatory School (Junior Va
  rsity Girls Girls Tennis)
 DESCRIPTION:Junior Varsity Girls Girls Tennis - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2653:7585974@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261007T160000
-DTEND;TZID=America/New_York:20261007T180000
-SUMMARY:Hillsborough High School at William Annin Middle School (Girls (M
- S - VARSITY) Soccer)
-DESCRIPTION:Girls (MS - VARSITY) Soccer - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2653:7579463@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261007T160000
-DTEND;TZID=America/New_York:20261007T180000
-SUMMARY:Hillsborough High School at South Hunterdon Regional H.S. (Girls 
- (MS - JV) Field Hockey)
-DESCRIPTION:Girls (MS - JV) Field Hockey - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2653:7577572@skyland-conference
@@ -4336,13 +4336,13 @@ SUMMARY:Hillsborough High School vs Seton Hall Prep School (Freshman Boys
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2653:7645199@skyland-conference
+UID:ds:2653:7782796@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T160000
 DTEND;TZID=America/New_York:20261210T180000
-SUMMARY:Hillsborough High School vs Warren Township Middle School (Girls 
- (MS - VARSITY) Basketball)
-DESCRIPTION:Girls (MS - VARSITY) Basketball - Home - 4:00 PM
+SUMMARY:Hillsborough High School at William Annin Middle School (Middle S
+ chool Coed Coed Wrestling)
+DESCRIPTION:Middle School Coed Coed Wrestling - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2653:7782785@skyland-conference
@@ -4354,13 +4354,13 @@ SUMMARY:Hillsborough High School at Warren Township Middle School (Boys (
 DESCRIPTION:Boys (MS - VARSITY) Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2653:7782796@skyland-conference
+UID:ds:2653:7645199@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T160000
 DTEND;TZID=America/New_York:20261210T180000
-SUMMARY:Hillsborough High School at William Annin Middle School (Middle S
- chool Coed Coed Wrestling)
-DESCRIPTION:Middle School Coed Coed Wrestling - Away - 4:00 PM
+SUMMARY:Hillsborough High School vs Warren Township Middle School (Girls 
+ (MS - VARSITY) Basketball)
+DESCRIPTION:Girls (MS - VARSITY) Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2653:7782787@skyland-conference
@@ -4426,22 +4426,13 @@ SUMMARY:North Hunterdon High School at Hillsborough High School (Varsity
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 5:40 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2653:7782851@skyland-conference
+UID:ds:2653:7771253@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T090000
 DTEND;TZID=America/New_York:20261212T110000
 SUMMARY:Hillsborough High School at Old Bridge High School (Varsity Boys 
  Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 9:00 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2653:7770421@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261212T100000
-DTEND;TZID=America/New_York:20261212T120000
-SUMMARY:Hillsborough High School at North Penn High School (Varsity Girls
-  Girls Wrestling)
-DESCRIPTION:Varsity Girls Girls Wrestling - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2653:7837088@skyland-conference
@@ -4451,6 +4442,15 @@ DTEND;TZID=America/New_York:20261212T120000
 SUMMARY:Hillsborough High School vs Watchung Hills Regional H.S. (Freshma
  n Boys Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2653:7783299@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261212T100000
+DTEND;TZID=America/New_York:20261212T120000
+SUMMARY:Hillsborough High School at North Penn High School (Varsity Girls
+  Girls Wrestling)
+DESCRIPTION:Varsity Girls Girls Wrestling - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105948871@skyland-conference
@@ -4543,7 +4543,7 @@ SUMMARY:Hillsborough High School vs Alexander Batcho Intermediate School
 DESCRIPTION:Girls (MS - JV) Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2653:7692503@skyland-conference
+UID:ds:2653:7782905@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261214T160000
 DTEND;TZID=America/New_York:20261214T180000
@@ -5355,15 +5355,6 @@ SUMMARY:Hillsborough High School at Randolph High School (Junior Varsity
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2653:7726568@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270105T150000
-DTEND;TZID=America/New_York:20270105T170000
-SUMMARY:Hillsborough High School vs East Brunswick High School (Varsity G
- irls Girls Swimming)
-DESCRIPTION:Varsity Girls Girls Swimming - Home - 3:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2653:7724590@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T150000
@@ -5371,6 +5362,15 @@ DTEND;TZID=America/New_York:20270105T170000
 SUMMARY:Hillsborough High School vs East Brunswick High School (Varsity B
  oys Boys Swimming)
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2653:7726568@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270105T150000
+DTEND;TZID=America/New_York:20270105T170000
+SUMMARY:Hillsborough High School vs East Brunswick High School (Varsity G
+ irls Girls Swimming)
+DESCRIPTION:Varsity Girls Girls Swimming - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2653:7832942@skyland-conference
@@ -5696,7 +5696,7 @@ SUMMARY:Hillsborough High School at The Hun School (Boys (MS - JV) Basket
 DESCRIPTION:Boys (MS - JV) Basketball - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2653:7783945@skyland-conference
+UID:ds:2653:7648631@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T170000
 DTEND;TZID=America/New_York:20270108T190000
@@ -6037,7 +6037,7 @@ SUMMARY:Hillsborough High School at Paul VI High School (Varsity Coed Coe
 DESCRIPTION:Varsity Coed Coed Ice Hockey - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2653:7784270@skyland-conference
+UID:ds:2653:7737689@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T160000
 DTEND;TZID=America/New_York:20270114T180000
@@ -6064,15 +6064,6 @@ SUMMARY:Hillsborough High School vs St Thomas Aquinas High School (Junior
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2653:7733085@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270114T180000
-DTEND;TZID=America/New_York:20270114T200000
-SUMMARY:Hillsborough High School vs St Thomas Aquinas High School (Freshm
- an Boys Boys Basketball)
-DESCRIPTION:Freshman Boys Boys Basketball - Home - 6:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2653:7448321@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T180000
@@ -6080,6 +6071,15 @@ DTEND;TZID=America/New_York:20270114T200000
 SUMMARY:Hillsborough High School at Ridge High School (Varsity Girls Girl
  s Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2653:7733085@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270114T180000
+DTEND;TZID=America/New_York:20270114T200000
+SUMMARY:Hillsborough High School vs St Thomas Aquinas High School (Freshm
+ an Boys Boys Basketball)
+DESCRIPTION:Freshman Boys Boys Basketball - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2653:7784316@skyland-conference
@@ -6109,7 +6109,7 @@ SUMMARY:Hillsborough High School at Montgomery High School (Boys (MS - VA
 DESCRIPTION:Boys (MS - VARSITY) Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2653:7784336@skyland-conference
+UID:ds:2653:7784337@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270115T170000
 DTEND;TZID=America/New_York:20270115T190000
@@ -6188,7 +6188,7 @@ SUMMARY:Hillsborough High School at TBD (Varsity Coed Coed Indoor Track)
 DESCRIPTION:Varsity Coed Coed Indoor Track - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:56a73841-6b39-475b-8298-0a8d82a3fd04@skyland
+UID:bb:MountSaintMaryAcademy:d1612bf1-9257-49fe-ba5a-76a7521b4058@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T113000
@@ -6198,7 +6198,7 @@ SUMMARY:Mount Saint Mary Academy vs Hillsborough High School (Junior Vars
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:6e71da31-1ca0-4a89-bb17-ab59e64c0509@skyland
+UID:bb:MountSaintMaryAcademy:4381baad-1f89-42c4-bb1f-3acd222bb1b5@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T130000
@@ -6253,7 +6253,7 @@ SUMMARY:Hillsborough High School at Mount Saint Mary Academy (Junior Vars
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2653:7784491@skyland-conference
+UID:ds:2653:7695216@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T170000
 DTEND;TZID=America/New_York:20270119T190000
@@ -6352,7 +6352,7 @@ SUMMARY:Hillsborough High School at Delaware Valley Regional H.S. (Junior
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2653:7737768@skyland-conference
+UID:ds:2653:7784560@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T170000
 DTEND;TZID=America/New_York:20270120T190000
@@ -6361,7 +6361,7 @@ SUMMARY:Hillsborough High School at William Annin Middle School (Girls (M
 DESCRIPTION:Girls (MS - JV) Basketball - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2653:7784573@skyland-conference
+UID:ds:2653:7781028@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T180000
 DTEND;TZID=America/New_York:20270120T200000
@@ -6559,7 +6559,7 @@ SUMMARY:Hillsborough High School at Manville High School (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Wrestling - Away - 6:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2653:7781048@skyland-conference
+UID:ds:2653:7784717@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270122T190000
 DTEND;TZID=America/New_York:20270122T210000
@@ -6685,15 +6685,6 @@ SUMMARY:Hillsborough High School at Summit High School (Varsity Coed Unif
 DESCRIPTION:Varsity Coed Unified Sports Basketball - Away - 4:40 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2653:7784884@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270126T173000
-DTEND;TZID=America/New_York:20270126T193000
-SUMMARY:Hillsborough High School vs Bridgewater-Raritan High School (Fres
- hman Boys Boys Basketball)
-DESCRIPTION:Freshman Boys Boys Basketball - Home - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2653:7448237@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T173000
@@ -6701,6 +6692,15 @@ DTEND;TZID=America/New_York:20270126T193000
 SUMMARY:Hillsborough High School vs Bridgewater-Raritan High School (Vars
  ity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2653:7784884@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270126T173000
+DTEND;TZID=America/New_York:20270126T193000
+SUMMARY:Hillsborough High School vs Bridgewater-Raritan High School (Fres
+ hman Boys Boys Basketball)
+DESCRIPTION:Freshman Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2653:7784885@skyland-conference
@@ -6712,7 +6712,7 @@ SUMMARY:Hillsborough High School at The Pingry School (Junior Varsity Gir
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2653:7784887@skyland-conference
+UID:ds:2653:7443823@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T180000
 DTEND;TZID=America/New_York:20270126T200000
@@ -6766,6 +6766,15 @@ SUMMARY:Hillsborough High School at Hunterdon Central Regional H.S. (Vars
 DESCRIPTION:Varsity Coed Coed Ice Hockey - Away - 3:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2653:7623520@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270128T160000
+DTEND;TZID=America/New_York:20270128T180000
+SUMMARY:Hillsborough High School vs Franklin High School (Junior Varsity 
+ Girls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2653:7784983@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T160000
@@ -6773,15 +6782,6 @@ DTEND;TZID=America/New_York:20270128T180000
 SUMMARY:Hillsborough High School at Ridge High School (Freshman Boys Boys
   Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2653:7784967@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270128T160000
-DTEND;TZID=America/New_York:20270128T180000
-SUMMARY:Hillsborough High School vs Franklin High School (Junior Varsity 
- Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2653:7784998@skyland-conference
@@ -6865,15 +6865,6 @@ SUMMARY:Hillsborough High School at The Hun School (Junior Varsity Girls
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2653:7480609@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270130T113000
-DTEND;TZID=America/New_York:20270130T133000
-SUMMARY:Hillsborough High School vs East Brunswick High School (Varsity B
- oys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 11:30 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2653:7719819@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270130T113000
@@ -6881,6 +6872,15 @@ DTEND;TZID=America/New_York:20270130T133000
 SUMMARY:Hillsborough High School vs East Brunswick High School (Freshman 
  Boys Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 11:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2653:7480609@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270130T113000
+DTEND;TZID=America/New_York:20270130T133000
+SUMMARY:Hillsborough High School vs East Brunswick High School (Varsity B
+ oys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2653:7785089@skyland-conference
@@ -6910,7 +6910,7 @@ SUMMARY:Hillsborough High School vs William Annin Middle School (Middle S
 DESCRIPTION:Middle School Coed Coed Wrestling - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2653:7785107@skyland-conference
+UID:ds:2653:7706777@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -6919,7 +6919,7 @@ SUMMARY:Hillsborough High School vs Montgomery High School (Middle School
 DESCRIPTION:Middle School Coed Coed Wrestling - Home
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2653:7706777@skyland-conference
+UID:ds:2653:7785107@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
