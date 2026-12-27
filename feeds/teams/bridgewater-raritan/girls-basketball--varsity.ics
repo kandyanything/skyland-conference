@@ -24,13 +24,13 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ds:2549:7654731@skyland-conference
+UID:arb:100734303@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261207T160000
 DTEND;TZID=America/New_York:20261207T180000
-SUMMARY:Bridgewater-Raritan High School at Manville High School (Varsity 
+SUMMARY:Manville High School vs Bridgewater-Raritan High School (Varsity 
  Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2549:7655773@skyland-conference
@@ -67,15 +67,6 @@ DTEND;TZID=America/New_York:20261217T193000
 SUMMARY:Bridgewater-Raritan High School vs Hunterdon Central Regional H.S
  . (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2665:7448297@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261217T173000
-DTEND;TZID=America/New_York:20261217T193000
-SUMMARY:Hunterdon Central Regional H.S. at Bridgewater-Raritan High Schoo
- l (Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2549:7544055@skyland-conference
@@ -141,15 +132,6 @@ SUMMARY:Bridgewater-Raritan High School vs Ridge High School (Varsity Gir
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2549:7757596@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270109T113000
-DTEND;TZID=America/New_York:20270109T133000
-SUMMARY:Bridgewater-Raritan High School at Warren Hills Regional School D
- istrict (Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 11:30 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:103410244@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T113000
@@ -159,7 +141,16 @@ SUMMARY:Warren Hills Regional H.S. vs Bridgewater-Raritan High School (Va
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:bb:MountSaintMaryAcademy:603a63c2-4f30-4eed-ba37-38459b4fb7cb@skyland
+UID:ds:2549:7757596@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270109T113000
+DTEND;TZID=America/New_York:20270109T133000
+SUMMARY:Bridgewater-Raritan High School at Warren Hills Regional School D
+ istrict (Varsity Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 11:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:bb:MountSaintMaryAcademy:31d21611-f6a8-481d-b5f4-7fc019edd28f@skyland
  -conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T123000
@@ -187,13 +178,13 @@ SUMMARY:Bridgewater-Raritan High School at Franklin High School (Varsity
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2549:7740808@skyland-conference
+UID:arb:105651707@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270116T113000
 DTEND;TZID=America/New_York:20270116T133000
-SUMMARY:Bridgewater-Raritan High School at Voorhees High School (Varsity 
+SUMMARY:Voorhees High School vs Bridgewater-Raritan High School (Varsity 
  Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 11:30 AM
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2549:7784416@skyland-conference
@@ -241,15 +232,6 @@ SUMMARY:Bridgewater-Raritan High School vs Princeton High School (Varsity
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2549:7784877@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270126T173000
-DTEND;TZID=America/New_York:20270126T193000
-SUMMARY:Bridgewater-Raritan High School at Watchung Hills Regional H.S. (
- Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:101705511@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T173000
@@ -259,13 +241,13 @@ SUMMARY:Watchung Hills Regional H.S. vs Bridgewater-Raritan High School (
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2549:7448345@skyland-conference
+UID:arb:102265146@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T190000
 DTEND;TZID=America/New_York:20270128T210000
-SUMMARY:Bridgewater-Raritan High School at Phillipsburg High School (Vars
+SUMMARY:Phillipsburg High School vs Bridgewater-Raritan High School (Vars
  ity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2549:7762998@skyland-conference

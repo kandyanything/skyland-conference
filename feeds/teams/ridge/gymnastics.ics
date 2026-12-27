@@ -23,24 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ds:2665:7508757@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260909T163000
-DTEND;TZID=America/New_York:20260909T183000
-SUMMARY:Hunterdon Central Regional H.S. at Ridge High School (Varsity Gir
- ls Gymnastics)
-DESCRIPTION:Varsity Girls Gymnastics - Away - 4:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2830:7508757@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260909T163000
-DTEND;TZID=America/New_York:20260909T183000
-SUMMARY:Ridge High School vs Watchung Hills Regional H.S. (Varsity Girls 
- Gymnastics)
-DESCRIPTION:Varsity Girls Gymnastics - Home - 4:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:103470581@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260909T163000
@@ -50,22 +32,13 @@ SUMMARY:Watchung Hills Regional H.S. vs Ridge High School (Varsity Girls
 DESCRIPTION:Varsity Girls Gymnastics - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2549:7508763@skyland-conference
+UID:ds:2665:7508757@skyland-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260916T163000
-DTEND;TZID=America/New_York:20260916T183000
-SUMMARY:Bridgewater-Raritan High School at Ridge High School (Varsity Gir
+DTSTART;TZID=America/New_York:20260909T163000
+DTEND;TZID=America/New_York:20260909T183000
+SUMMARY:Hunterdon Central Regional H.S. at Ridge High School (Varsity Gir
  ls Gymnastics)
 DESCRIPTION:Varsity Girls Gymnastics - Away - 4:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2830:7508763@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260916T163000
-DTEND;TZID=America/New_York:20260916T183000
-SUMMARY:Ridge High School vs Watchung Hills Regional H.S. (Varsity Girls 
- Gymnastics)
-DESCRIPTION:Varsity Girls Gymnastics - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:98711626@skyland-conference
@@ -74,6 +47,15 @@ DTSTART;TZID=America/New_York:20260916T163000
 DTEND;TZID=America/New_York:20260916T183000
 SUMMARY:Watchung Hills Regional H.S. at Ridge High School (Varsity Girls 
  Gymnastics)
+DESCRIPTION:Varsity Girls Gymnastics - Away - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2549:7508763@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260916T163000
+DTEND;TZID=America/New_York:20260916T183000
+SUMMARY:Bridgewater-Raritan High School at Ridge High School (Varsity Gir
+ ls Gymnastics)
 DESCRIPTION:Varsity Girls Gymnastics - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT

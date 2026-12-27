@@ -24,13 +24,13 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ds:2830:7666056@skyland-conference
+UID:arb:106172151@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261216T170000
 DTEND;TZID=America/New_York:20261216T190000
-SUMMARY:Ridge High School vs Phillipsburg High School (Junior Varsity Boy
+SUMMARY:Phillipsburg High School at Ridge High School (Junior Varsity Boy
  s Boys Wrestling)
-DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 5:00 PM
+DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2830:7843435@skyland-conference
@@ -40,6 +40,15 @@ DTEND;TZID=America/New_York:20261219T110000
 SUMMARY:Ridge High School vs West Essex High School (Junior Varsity Boys 
  Boys Wrestling)
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106229355@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261220T090000
+DTEND;TZID=America/New_York:20261220T110000
+SUMMARY:Voorhees High School at Ridge High School (Junior Varsity Boys Bo
+ ys Wrestling)
+DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2830:7783035@skyland-conference
@@ -58,15 +67,6 @@ DTEND;TZID=America/New_York:20261220T110000
 SUMMARY:Ridge High School vs Cranford High School (Junior Varsity Boys Bo
  ys Wrestling)
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 9:00 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:106229355@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261220T090000
-DTEND;TZID=America/New_York:20261220T110000
-SUMMARY:Voorhees High School at Ridge High School (Junior Varsity Boys Bo
- ys Wrestling)
-DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2549:7653787@skyland-conference
@@ -150,13 +150,13 @@ SUMMARY:Ridge High School vs Long Branch High School (Junior Varsity Boys
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2830:7666118@skyland-conference
+UID:arb:100998637@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T173000
 DTEND;TZID=America/New_York:20270120T193000
-SUMMARY:Ridge High School vs North Hunterdon High School (Junior Varsity 
+SUMMARY:North Hunterdon High School at Ridge High School (Junior Varsity 
  Boys Boys Wrestling)
-DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 5:30 PM
+DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2830:7784700@skyland-conference
@@ -202,15 +202,6 @@ DTEND;TZID=America/New_York:20270127T193000
 SUMMARY:Delaware Valley Regional H.S. at Ridge High School (Junior Varsit
  y Boys Boys Wrestling)
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2830:7666199@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270127T173000
-DTEND;TZID=America/New_York:20270127T193000
-SUMMARY:Ridge High School vs Delaware Valley Regional H.S. (Junior Varsit
- y Boys Boys Wrestling)
-DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2830:7785104@skyland-conference

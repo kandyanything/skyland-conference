@@ -131,6 +131,15 @@ SUMMARY:Hillsborough High School at Bernards High School (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:103695804@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260908T161500
+DTEND;TZID=America/New_York:20260908T181500
+SUMMARY:Somerville High School at Hillsborough High School (Varsity Girls
+  Girls Cross Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2535:7575999@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260908T161500
@@ -146,15 +155,6 @@ DTSTART;TZID=America/New_York:20260908T161500
 DTEND;TZID=America/New_York:20260908T181500
 SUMMARY:Hillsborough High School at Bernards High School (Varsity Girls G
  irls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:103695804@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260908T161500
-DTEND;TZID=America/New_York:20260908T181500
-SUMMARY:Somerville High School at Hillsborough High School (Varsity Girls
-  Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -407,24 +407,6 @@ SUMMARY:Somerville High School at Phillipsburg High School (Varsity Girls
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2653:7576016@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261013T100000
-DTEND;TZID=America/New_York:20261013T120000
-SUMMARY:Hillsborough High School at Phillipsburg High School (Varsity Gir
- ls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 10:00 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2665:7544096@skyland-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261013T100000
-DTEND;TZID=America/New_York:20261013T120000
-SUMMARY:Hunterdon Central Regional H.S. at Phillipsburg High School (Vars
- ity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 10:00 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:103734636@skyland-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261013T100000
@@ -443,13 +425,22 @@ SUMMARY:Phillipsburg High School vs Voorhees High School (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Cross Country - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2653:7576017@skyland-conference
+UID:ds:2653:7576016@skyland-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261021T150000
-DTEND;TZID=America/New_York:20261021T170000
-SUMMARY:Hillsborough High School at TBD (Varsity Girls Girls Cross Countr
- y)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 3:00 PM
+DTSTART;TZID=America/New_York:20261013T100000
+DTEND;TZID=America/New_York:20261013T120000
+SUMMARY:Hillsborough High School at Phillipsburg High School (Varsity Gir
+ ls Girls Cross Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2665:7544096@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261013T100000
+DTEND;TZID=America/New_York:20261013T120000
+SUMMARY:Hunterdon Central Regional H.S. at Phillipsburg High School (Vars
+ ity Girls Girls Cross Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103696706@skyland-conference
@@ -461,13 +452,13 @@ SUMMARY:Somerville High School at Ridge High School (Varsity Girls Girls
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2665:7544097@skyland-conference
+UID:ds:2653:7576017@skyland-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261022T100000
-DTEND;TZID=America/New_York:20261022T120000
-SUMMARY:Hunterdon Central Regional H.S. at Phillipsburg High School (Vars
- ity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 10:00 AM
+DTSTART;TZID=America/New_York:20261021T150000
+DTEND;TZID=America/New_York:20261021T170000
+SUMMARY:Hillsborough High School at TBD (Varsity Girls Girls Cross Countr
+ y)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103734708@skyland-conference
@@ -486,6 +477,15 @@ DTEND;TZID=America/New_York:20261022T120000
 SUMMARY:Phillipsburg High School vs Voorhees High School (Varsity Girls G
  irls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Home - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2665:7544097@skyland-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261022T100000
+DTEND;TZID=America/New_York:20261022T120000
+SUMMARY:Hunterdon Central Regional H.S. at Phillipsburg High School (Vars
+ ity Girls Girls Cross Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103735046@skyland-conference
