@@ -1,0 +1,92 @@
+name: Refresh articles and videos
+
+# Separate from the schedule on purpose. These used to be steps inside the
+# schedule rebuild, so when DigitalSports refused the schedule bot on Dec 21
+# 2026 the articles and videos froze for six days along with it. This job never
+# reads, builds or waits for the schedule.
+#
+# Articles need refreshing once a day. GitHub drops roughly half of all
+# scheduled slots, so this asks for six and any one of them is enough.
+on:
+  schedule:
+    - cron: '55 1,5,9,13,17,21 * * *'
+  workflow_dispatch:         # and on demand
+
+concurrency:
+  group: content-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Build news feed
+        id: news
+        continue-on-error: true
+        run: node scripts/build-news.js
+
+      # Weekly, on Sundays. Every run checks for itself whether a refresh is
+      # due, so a Sunday lost to GitHub heals on the next run.
+      - name: Refresh Vision videos (weekly, Sundays)
+        id: videos
+        continue-on-error: true
+        run: |
+          DO=$(node -e "
+            try {
+              const j = require('./data/videos.json');
+              const g = j.generated ? Date.parse(j.generated) : 0;
+              const days = (Date.now() - g) / 86400000;
+              const sunday = new Date().getUTCDay() === 0;
+              console.log((!g || days >= 7 || (sunday && days >= 1)) ? 'yes' : 'no');
+            } catch (e) { console.log('yes'); }
+          ")
+          if [ "$DO" = "yes" ]; then
+            node scripts/build-nfhs-videos.js --weeks 6 --max 60
+          else
+            echo "videos.json is current - skipping the Vision refresh"
+          fi
+
+      # If one of the two failed, the other still goes out.
+      - name: Publish
+        env:
+          NEWS: ${{ steps.news.outcome }}
+          VIDEOS: ${{ steps.videos.outcome }}
+        run: |
+          [ "$NEWS" = "success" ] || git checkout -- data/news.json
+          [ "$VIDEOS" = "success" ] || git checkout -- data/videos.json
+          git config user.name  "skyland-schedule-bot"
+          git config user.email "actions@github.com"
+          git add data/news.json data/videos.json
+          if git diff --cached --quiet; then
+            echo "no change - nothing to publish"
+            exit 0
+          fi
+          git commit -m "Articles and videos refresh"
+          # the schedule job may have pushed meanwhile; it touches other files
+          for attempt in 1 2 3; do
+            if git push; then
+              echo "pushed on attempt $attempt"
+              exit 0
+            fi
+            echo "push rejected - rebasing onto origin/main and retrying"
+            git fetch origin main
+            git rebase -X theirs origin/main || { git rebase --abort || true; }
+          done
+          echo "could not push after 3 attempts"
+          exit 1
+
+      - name: Report a failed refresh
+        if: steps.news.outcome == 'failure' || steps.videos.outcome == 'failure'
+        run: |
+          echo "::error::Articles: ${{ steps.news.outcome }}, videos: ${{ steps.videos.outcome }}"
+          exit 1

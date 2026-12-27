@@ -20,7 +20,7 @@
 const fs = require('fs');
 const path = require('path');
 const arbiter      = require('./sources/arbiter');
-const digitalsports = require('./sources/digitalsports');
+const digitalsportsDaily = require('./sources/digitalsports-daily');
 const blackbaud    = require('./sources/blackbaud');
 const finalsite    = require('./sources/finalsite');
 
@@ -170,20 +170,6 @@ async function fetchRaw(start, end) {
     const all    = [];
     const report = [];
 
-    for (const school of DS_SCHOOLS) {
-        try {
-            const events = await withRetry(school.name, () =>
-                digitalsports.fetchSchool(school, start, end, { pauseMs: 600 }));
-            all.push(...events);
-            report.push({ school: school.name, source: 'digitalsports', games: events.length, ok: events.length > 0 });
-            console.log(PAD(events.length) + ' games  ' + school.name);
-        } catch (err) {
-            report.push({ school: school.name, source: 'digitalsports', games: 0, ok: false, error: err.message });
-            console.log('  FAILED         ' + school.name + ': ' + err.message);
-        }
-        await sleep(PAUSE_MS);
-    }
-
     for (const school of ARBITER_SCHOOLS) {
         try {
             const events = await withRetry(school.name, () => arbiter.fetchSchool(school, start, end));
@@ -222,6 +208,16 @@ async function fetchRaw(start, end) {
         }
         await sleep(PAUSE_MS);
     }
+
+    // DigitalSports last: it is read once a day, slowly, and otherwise answered
+    // from what was read before. See sources/digitalsports-daily.js.
+    const ds = await digitalsportsDaily.collect(DS_SCHOOLS, start, end, {
+        hourUTC: 21,             // every conference has its own slot
+        others: all,
+        failedOthers: new Set(report.filter(r => !r.ok).map(r => r.school)),
+    });
+    all.push(...ds.events);
+    report.push(...ds.report);
 
     return { all, report };
 }

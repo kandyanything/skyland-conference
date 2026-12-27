@@ -42,6 +42,23 @@ jobs:
       - name: Fetch every school
         run: node scripts/build-schedule.js
 
+      # DigitalSports is read once a day at most. Record that straight away, so a
+      # failure further down cannot make the next run read it all over again.
+      - name: Save DigitalSports progress
+        if: always()
+        run: |
+          git config user.name  "skyland-schedule-bot"
+          git config user.email "actions@github.com"
+          git add scripts/ds-cache.json
+          if git diff --cached --quiet; then echo "no DigitalSports pass this run"; exit 0; fi
+          git commit -q -m "DigitalSports: daily pass [skip ci]"
+          for attempt in 1 2 3; do
+            git push && exit 0
+            git fetch origin main
+            git rebase --autostash -X theirs origin/main || { git rebase --abort || true; }
+          done
+          exit 1
+
       # A build can succeed while returning far too little, if a source changes
       # shape or fails. Fail here rather than publishing a gutted calendar - the
       # next run three hours later will try again.
@@ -53,37 +70,14 @@ jobs:
           node scripts/split-schedule.js
           node scripts/build-feeds.js
 
-      - name: Build news feed
-        continue-on-error: true
-        run: node scripts/build-news.js
+      # Articles and videos are deliberately not here: they have their own job,
+      # content.yml, so nothing that goes wrong with the schedule can stop them.
 
-      # Vision only needs refreshing weekly, but a weekly cron is a poor way to
-      # get that: GitHub drops roughly half of all scheduled slots, so a Sunday-only
-      # job would miss most Sundays. This rides the three-hourly run and decides for
-      # itself, so a Sunday lost to GitHub heals on the next run rather than waiting
-      # another week.
-      - name: Refresh Vision videos (weekly, Sundays)
-        continue-on-error: true
-        run: |
-          DO=$(node -e "
-            try {
-              const j = require('./data/videos.json');
-              const g = j.generated ? Date.parse(j.generated) : 0;
-              const days = (Date.now() - g) / 86400000;
-              const sunday = new Date().getUTCDay() === 0;
-              console.log((!g || days >= 7 || (sunday && days >= 1)) ? 'yes' : 'no');
-            } catch (e) { console.log('yes'); }
-          ")
-          if [ "$DO" = "yes" ]; then
-            node scripts/build-nfhs-videos.js --weeks 6 --max 60
-          else
-            echo "videos.json is current - skipping the Vision refresh"
-          fi
       - name: Commit if anything changed
         run: |
           git config user.name  "skyland-schedule-bot"
           git config user.email "actions@github.com"
-          git add data/schedule.json data/schedule/ feeds data/news.json data/videos.json
+          git add data/schedule.json data/schedule/ feeds
           if git diff --cached --quiet; then
             echo "no change - nothing to publish"
             exit 0
@@ -108,3 +102,7 @@ jobs:
           done
           echo "could not push after 3 attempts"
           exit 1
+
+      # Runs after publishing, so a red run here never holds anything back.
+      - name: Flag stale DigitalSports schedules
+        run: node scripts/ds-status.js
